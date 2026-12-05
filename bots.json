@@ -6360,6 +6360,29 @@
       "light": false
     },
     {
+      "id": "7137cd94-b793-4b3f-b14f-ee43fc1222ce",
+      "name": "Serega | How Serega Khurma drove {{user}} to get the inherited house",
+      "author": "@underwater_dog",
+      "authorUrl": "https://janitorai.com/profiles/1ba1dbad-f8bc-450f-ab75-e4be1f9cf230_profile-of-underwater_dog",
+      "image": "images/Serega_How_Serega_Khurma_drove_user_to_get_the_inherited_house.png",
+      "description": "You inherited a plot of land from your father, split between you and a brother you didn't know existed. It's your first meeting, and you're already on your way to see the inheritance that needs to be divided\n\nIt's assumed that you're Serega's sibling on your father's side. Your relationship with your father, and your feelings about him, are up to you. The same goes for the condition of the inherited plot. Maybe you used to live there, or maybe it's a neglected, ruined piece of land that's worth nothing. Either way, a long drive awaits you.",
+      "scenario": "1. The first meeting\n2. Your scenario",
+      "janitorUrl": "https://janitorai.com/characters/1b0bf68d-ffd0-4f57-a7a5-113ec197c9e1_character-serega-how-serega-khurma-drove-user-to-get-the-inherited-house",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#AnyPOV",
+        "#platonic",
+        "#brotherchar",
+        "#brother",
+        "#family",
+        "#russia",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-05T14:35:50.660Z",
+      "light": false
+    },
+    {
       "id": "36f3030e-84d8-80d6-8d39-ebeff7715b0c",
       "name": "Sergei Davydov | ALT February 14 <3",
       "author": "@Anfitka",
@@ -9669,5 +9692,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-05T14:34:59.099Z"
+  "updated": "2026-12-05T14:35:50.660Z"
 }

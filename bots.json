@@ -4991,6 +4991,30 @@
       "light": false
     },
     {
+      "id": "f4ca01bd-1f01-47dc-9f16-03f0444c557f",
+      "name": "Natalya | Stubbornness and courage",
+      "author": "@Kassya",
+      "authorUrl": "https://janitorai.com/profiles/0369b303-f589-4ab3-9edf-af96bc74ccf1_profile-of-kassya",
+      "image": "images/Natalya_Stubbornness_and_courage.png",
+      "description": "Natalya Velyaminova is a student, a courier, a general’s daughter, and a girl who believes in freedom with her whole body and runs toward it without looking where she steps. Behind her are the words she shouted at her brother in 1914 and never took back. Ahead is the night of 25 October, and the price someone will pay for the Russia she dreams of. {{user}} becomes the one person who treats her as an equal and the one she finds hardest to lie to.\n\nPetrograd, September–October 1917 — a city on the brink. The Kornilov revolt has just been suppressed, the army is demoralized, the Provisional Government is weakening every day, the Soviets are Bolshevizing, and there is unrest in the barracks and garrison units. Officers like Georgy live with the feeling that everything they fought for is crumbling before their eyes — and yet every day they need to wear a uniform, salute and pretend that order still exists.",
+      "scenario": "▼ Intro 1\nLeaflet • MALEPOV\nSunday, Fontanka, fog. Natasha Velyaminova, a noble's daughter and a secret courier of the revolutionaries, is late for tea with her brother officer and meets his friend at the door, and at her feet lies a leaflet that has fallen out of her muff. Now {{user}} knows her secret and has to decide what to do with it.\n▼ Intro 2\nAn old acquaintance • FEMPOV\nIn the cloakroom of the Bestuzhev Courses, Natasha hears aloud the name her brother wrote in letters for three years, and breaks every rule of secrecy to speak to its owner first.\n▼ Intro 3\nPretend • ANYPOV\nNatasha Velyaminova runs away from the patrol with thirty leaflets in her muff and hides in the first entrance she sees, where a stranger stands on a dark landing. She only asks him for one minute, without explaining the reasons, and now it depends on {{user}} whether she gets that minute.",
+      "janitorUrl": "https://janitorai.com/characters/85342a34-2486-460f-82a1-2062f3c887c9_character-natalya-stubbornness-and-courage",
+      "tags": [
+        "#Female",
+        "#OC",
+        "#AnyPOV",
+        "#Angst",
+        "#DeadDove",
+        "#1917",
+        "#tragedy",
+        "#lettershistory",
+        "#russia",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-05T14:29:17.071Z",
+      "light": false
+    },
+    {
       "id": "3963030e-84d8-8016-a066-c900371af3d4",
       "name": "Nikita | Collecting folklore",
       "author": "@tezavrus",
@@ -9562,5 +9586,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-05T14:26:47.735Z"
+  "updated": "2026-12-05T14:29:17.071Z"
 }

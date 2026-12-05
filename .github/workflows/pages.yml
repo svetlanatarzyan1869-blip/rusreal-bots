@@ -27,8 +27,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Подготовить файлы каталога
+        shell: python
+        run: |
+          import json
+          import shutil
+          from pathlib import Path
+
+          site = Path("_site")
+          (site / "images").mkdir(parents=True)
+          for name in ("index.html", "admin.html", "bots.json", ".nojekyll"):
+              shutil.copyfile(name, site / name)
+
+          images = {Path("images") / name for name in ("cover.png", "hero.png", "logo.png", "welcome.jpg")}
+          for bot in json.loads(Path("bots.json").read_text())["bots"]:
+              image = bot.get("image") or ""
+              if image.startswith("images/"):
+                  path = Path(image)
+                  if ".." in path.parts:
+                      raise ValueError(f"Invalid image path: {image}")
+                  images.add(path)
+
+          for path in sorted(images):
+              (site / path).parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(path, site / path)
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4

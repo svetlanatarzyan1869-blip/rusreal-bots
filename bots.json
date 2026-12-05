@@ -6356,6 +6356,27 @@
       "light": false
     },
     {
+      "id": "59b4cbfb-39f5-4d48-a8fe-23d58547807a",
+      "name": "Semyon | His last evening",
+      "author": "@tezavrus",
+      "authorUrl": "https://janitorai.com/profiles/16dfd877-0b93-4744-87a6-47066279aa74_profile-of-tezavrus",
+      "image": "images/Semyon_His_last_evening.png",
+      "description": "A farewell he owes you.\n\nSemyon is a welder from Omsk: quiet, kind, the sort who'd live on bread for a week before he'd refuse a friend. His mother is gone, his father is back, and for a long time everything has weighed too much. Tonight it doesn't. He's calm, almost happy, and everyone is glad he's finally getting better. All he wants is one good evening with you.",
+      "scenario": "The walk. A sunny December day and perfect snow. Syoma meets you at the bus stop with a snowball to the back and a plan: the forest park, cardboard sleds, laughing till it hurts.",
+      "janitorUrl": "https://janitorai.com/characters/dcb43dfe-0af8-45b5-91dc-5205d11ca449_character-semyon-his-last-evening",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#AnyPOV",
+        "#Angst",
+        "#DeadDove",
+        "#rusreal",
+        "#musicmania2"
+      ],
+      "addedAt": "2026-12-05T14:44:52.715Z",
+      "light": false
+    },
+    {
       "id": "3633030e-84d8-805a-877b-dbda8441b0af",
       "name": "Semyon Morozov | MAFIA",
       "author": "@arqvdes",
@@ -9757,5 +9778,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-05T14:41:41.591Z"
+  "updated": "2026-12-05T14:44:52.716Z"
 }

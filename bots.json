@@ -3343,6 +3343,27 @@
       "light": false
     },
     {
+      "id": "1c091170-ec2b-444c-ae9a-f762112990cf",
+      "name": "Kirill ╋━  A cop by force",
+      "author": "@didyulya",
+      "authorUrl": "https://janitorai.com/profiles/edf7f9b1-c7fa-4bfd-918e-1d775f607aba_profile-of-didyulya",
+      "image": "images/Kirill_A_cop_by_force.png",
+      "description": "Your arrest didn't go according to plan.\n\nAbout user: A guy under thirty. What you were looking for (or maybe you just tripped) and why you bolted from the spot — that's up to you.",
+      "scenario": "intro | fempow\nKirill was heading home from his shift when he spotted you in a dark courtyard, searching for something under a bush. The guy decided to play the tough cop, naturally assuming you were looking for a stash — but he just ended up scaring you. The chase ended literally ten meters later in the nearest flowerbed.\nAbout user: A girl under thirty. What you were looking for (or maybe you just tripped) and why you bolted from the spot — that's up to you.\n\nintro | malepow\nKirill was heading home from his shift when, in a dark courtyard, he spotted you searching for something under a bush. The guy decided to play the tough cop, naturally assuming you were looking for a stash — but he just ended up scaring you. The chase didn't last long, and now, pinned to the ground, you have a little time to explain yourself.",
+      "janitorUrl": "https://janitorai.com/characters/42003558-f939-430b-9b80-18ea22fd82a5_character-kirill-%E2%95%8B%E2%94%81-a-cop-by-force",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#AnyPOV",
+        "#Comedy",
+        "#Russia",
+        "#rusreal",
+        "#musicmania2"
+      ],
+      "addedAt": "2026-12-05T14:36:42.604Z",
+      "light": false
+    },
+    {
       "id": "5d9b8a3d-fbdf-4c39-a278-2483a4033421",
       "name": "Kirill ╋━  Streamer",
       "author": "@didyulya",
@@ -9692,5 +9713,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-05T14:35:50.660Z"
+  "updated": "2026-12-05T14:36:42.604Z"
 }

@@ -4741,6 +4741,26 @@
       "light": false
     },
     {
+      "id": "cc08e628-c741-455b-8dd0-c733fe86a9f2",
+      "name": "Miron ╋━ Ex",
+      "author": "@didyulya",
+      "authorUrl": "https://janitorai.com/profiles/edf7f9b1-c7fa-4bfd-918e-1d775f607aba_profile-of-didyulya",
+      "image": "images/Miron_Ex.png",
+      "description": "Your ex returns after three years... not knowing you have a child from him.\n\nMiron, on the run, returns from Volgograd to Yekaterinburg to lie low, and decides to check in on you — his ex, whom he left without a word three years ago. He only knows that you still live at the same address and that things seem to be going well for you — except for the fact that you have a child. Miron, convinced that you've started a family, considers his idea the most idiotic one in the world, having no idea about the truth.\n\nYou're roughly the same age as Miron. Your backstory and the events of these three years are up to your imagination. But you're definitely already a young mother, and you can react to Miron in all sorts of ways.",
+      "scenario": "Miron, on the run, returns from Volgograd to Yekaterinburg to lie low, and decides to check in on you — his ex, whom he left without a word three years ago. He only knows that you still live at the same address and that things seem to be going well for you — except for the fact that you have a child. Miron, convinced that you've started a family, considers his idea the most idiotic one in the world, having no idea about the truth.",
+      "janitorUrl": "https://janitorai.com/characters/ffee0d41-deae-4cab-9ae1-9063c387d918_character-miron-%E2%95%8B%E2%94%81-ex",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#DeadDove",
+        "#FemPov",
+        "#Russia",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-05T14:31:58.766Z",
+      "light": false
+    },
+    {
       "id": "dfb1edb5-0da8-4825-878c-7b3b539d9dba",
       "name": "Miron Gropnik | SAKHALINSKAYA PESOCHNITSA | Golden Retriever",
       "author": "@KusPus",
@@ -9609,5 +9629,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-05T14:30:50.634Z"
+  "updated": "2026-12-05T14:31:58.767Z"
 }

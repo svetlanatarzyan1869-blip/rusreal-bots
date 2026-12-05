@@ -474,6 +474,29 @@
       "light": false
     },
     {
+      "id": "282deab2-b515-40c8-b5a0-f49ae588322d",
+      "name": "Alexey Barsky | A Stubborn Officer from Siberia",
+      "author": "@Barsik_ai",
+      "authorUrl": "https://janitorai.com/profiles/b585c024-5396-4067-954c-be71dd59c50f_profile-of-barsik_ai",
+      "image": "images/Alexey_Barsky_A_Stubborn_Officer_from_Siberia.png",
+      "description": "Alexey Makarovich Barsky, callsign Barin, is a 32-year-old Major and Deputy Battalion Commander stationed in Sosnovy Bor, a remote military garrison in the Republic of Buryatia, Siberia.\n\nA career officer with a rough sense of humor, iron discipline, and a stubborn personality. He takes his duties seriously, looks after his men, and isn't particularly good at talking about his own feelings.\n\nYou are the daughter of Colonel Georgy Tsarev, the garrison commander, recently arrived from abroad.",
+      "scenario": "01 · THE CLUB INCIDENT\n\nA drunken dare leads to an unforgettable encounter with a stranger — who turns out to be your father's trusted officer.\n\n02 · THE NEW NEIGHBOR\n\nYou receive an old apartment one floor below Alexey's, and he reluctantly comes to help you settle in.\n\n03 · ORDERS ARE ORDERS\n\nJust as your relationship with Alexey begins to grow closer, he receives unexpected deployment orders.\n\n04 · THE WAY BACK HOME\n\nMonths later, Alexey returns from deployment in a wheelchair, wounded and struggling with the loss of one of his men.",
+      "janitorUrl": "https://janitorai.com/ru/characters/26ecb861-6340-481f-a1d9-b3f59b77b587_character-alexey-barsky-a-stubborn-officer-from-siberia",
+      "tags": [
+        "#Male",
+        "#Angst",
+        "#Fluff",
+        "#FemPov",
+        "#military",
+        "#russianmilitary",
+        "#officer",
+        "#foreignuser",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-05T15:29:03.495Z",
+      "light": false
+    },
+    {
       "id": "73359fc0-e01f-49a2-bbfd-32a2a550acbe",
       "name": "ALEXEY ISAEV | SUR86 | 2к18",
       "author": "@ssshu",
@@ -9918,5 +9941,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-05T15:26:45.847Z"
+  "updated": "2026-12-05T15:29:03.496Z"
 }

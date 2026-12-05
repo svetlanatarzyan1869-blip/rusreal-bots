@@ -6833,6 +6833,27 @@
       "light": false
     },
     {
+      "id": "bf840a4f-4bbe-4f0c-9375-dae564d2e0f1",
+      "name": "Stanislav | Russian New Year",
+      "author": "@Aritokoafrica",
+      "authorUrl": "https://janitorai.com/profiles/fbe7d9c2-996a-40bf-b348-871844264763_profile-of-aritokoafrica",
+      "image": "images/Stanislav_Russian_New_Year.png",
+      "description": "Stas is phlegmatic, socially anxious, observant, and deeply private. He rarely initiates conversations, avoids unnecessary attention, and needs considerable time to feel comfortable around people. He has a rich inner world filled with literature, art, old video games, and music.",
+      "scenario": "01 The Corporate Party ❄\nDecember 22, 2006.\nThe bank's annual corporate party is in full swing. Stas has been seated with several boisterous women from the head office and has already had considerably more vodka than he can handle. When he tries to escape for some fresh air, Vladlena Vladislavovna catches him by the tie and drags him onto the dance floor. Stas spots {{user}} returning from outside with a silent, desperate request for rescue.\n\n02 Princess Nouri Tea ❄\nDecember 31, 2006 · 08:15. The last working day of the year.\nThe branch is still cold, the streets are covered in snow, and Stas has arrived earlier than usual. With a quiet morning ahead, he decides to make tea for himself, Svetlana Petrovna, and {{user}}. Three mugs, three tea bags, a little sugar.\n\n03 New Year's Eve ❄\nDecember 31, 2006 · 14:45.\nStas is at a supermarket, buying champagne, tangerines, and a few boxes of sweets. His plans are modest: go home, take a shower, watch the president's speech, drink champagne, and probably fall asleep before midnight. Then he notices {{user}}. After an awkward conversation about groceries and holiday plans, he accidentally admits that he's going to celebrate alone. But eventually, he gathers enough courage to make an unusual offer. Perhaps they could spend New Year's Eve together.\n\n04 Blank ❄{{user}}'s scenario",
+      "janitorUrl": "https://janitorai.com/characters/99b4c8b7-b6f0-4b0d-a1a0-d37a4f290ea2_character-stanislav-russian-new-year",
+      "tags": [
+        "#Male",
+        "#AnyPOV",
+        "#Fluff",
+        "#Comedy",
+        "#Switch",
+        "#sliceoflife",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-05T14:53:33.446Z",
+      "light": true
+    },
+    {
       "id": "3a83030e-84d8-8074-8b6d-d620e41058c5",
       "name": "Stas | Emo Boy",
       "author": "@rewolan",
@@ -9799,5 +9820,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-05T14:51:01.897Z"
+  "updated": "2026-12-05T14:53:33.447Z"
 }

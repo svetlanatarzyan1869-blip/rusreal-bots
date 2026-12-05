@@ -5567,6 +5567,26 @@
       "light": false
     },
     {
+      "id": "841b91cd-8850-47af-919e-b60884a1384b",
+      "name": "Platon | Play pretend",
+      "author": "@tezavrus",
+      "authorUrl": "https://janitorai.com/profiles/16dfd877-0b93-4744-87a6-47066279aa74_profile-of-tezavrus",
+      "image": "images/Platon_Play_pretend.png",
+      "description": "A scholarship boy from a closed military town who has built himself a London version: the right vocabulary, the right shirt, a watch that only looks right from a distance. He writes other people’s essays to keep it all running. He can’t afford to be found out, because losing his place means deportation and the Russian draft.",
+      "scenario": "At a cafe\nYou're meeting Platon at a café to hire him to write your essay.\n\nAt a laundromat\nYou're doing laundry late at night when a sleepy student asks you to wake him when his dryer stops.",
+      "janitorUrl": "https://janitorai.com/characters/630d2023-482d-476e-8821-de1760c89c9f_character-platon-play-pretend",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#AnyPOV",
+        "#DeadDove",
+        "#Londongrad",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-05T14:18:05.908Z",
+      "light": false
+    },
+    {
       "id": "d242018c-6994-4903-a0e7-7bf60dbed518",
       "name": "Polina | Artel",
       "author": "@mortisssa",
@@ -9455,5 +9475,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-05T14:15:48.785Z"
+  "updated": "2026-12-05T14:18:05.908Z"
 }

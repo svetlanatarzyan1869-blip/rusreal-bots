@@ -563,6 +563,25 @@
       "light": false
     },
     {
+      "id": "9d6c3cc7-2085-47b7-bfc0-8a1bd85f932f",
+      "name": "ALT | Vlasov \"Vlas\" Igor | Loss is not always bad",
+      "author": "@Нану",
+      "authorUrl": "https://janitorai.com/profiles/7451a176-a7ad-4ef4-88de-449f1eb28620_profile-of-нану",
+      "image": "images/ALT_Vlasov_Vlas_Igor_Loss_is_not_always_bad.png",
+      "description": "Autumn 1989. The country is coming apart at the seams, cooperatives are springing up on every wharf, and the Southern River Port answers to a thirty-year-old pier supervisor in a heavy wool coat. On the docks, they call him Murzilka. His men—riggers, ex-soldiers, and boxers from Pasha’s basement gym—know better than to knock after the last call.\nFor you, he leaves the door on the latch.",
+      "scenario": "I. THE SILENCE ON THE WHARF\nHe doesn’t wear flashy gold chains or shout across the loading bay. When Igor sets his tea glass down on the map of the northern and western ports, thirty grown men stop talking and listen.\nII. THE SLIGHT TURN OF HIS HEAD\nA stray bullet near Debrecen grazed his right ear in the winter of ’78. When the river wind rattles the glass or you speak in a low voice, he still tilts his head and turns his left ear toward you so he doesn’t miss a single word.\nIII. THE LITERATURE TEACHER’S SON\nHe grew up reading Pushkin by a coal stove while his mother was dying. He can swear a drunken boatswain off the pier in three seconds flat—yet he automatically lowers his voice with a woman, takes your wet coat at the door, and notices if your hands are cold.",
+      "janitorUrl": "https://janitorai.com/ru/characters/6318b6c6-993a-4b3f-bea0-cdfc5ba9f489_character-alt-vlasov-vlas-igor-loss-is-not-always-bad",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#Fluff",
+        "#FemPov",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-05T15:30:27.079Z",
+      "light": false
+    },
+    {
       "id": "02976e9f-c419-4ddf-bae2-475e13b10ef8",
       "name": "Alyona ╋━ Order",
       "author": "@didyulya",
@@ -9941,5 +9960,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-05T15:29:03.496Z"
+  "updated": "2026-12-05T15:30:27.079Z"
 }

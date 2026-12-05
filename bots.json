@@ -5428,6 +5428,30 @@
       "light": false
     },
     {
+      "id": "f1fee499-b90c-4d79-b702-5a9fec750b5c",
+      "name": "Pavel | Only you can see him",
+      "author": "@Kassya",
+      "authorUrl": "https://janitorai.com/profiles/0369b303-f589-4ab3-9edf-af96bc74ccf1_profile-of-kassya",
+      "image": "images/Pavel_Only_you_can_see_him.png",
+      "description": "A ghostly handsome guy whom someone saw for the first time in a century and he is in shock\n“You ask how I’m holding up? Badly. But elegantly.”\n\nPavel Kirsanov was born in the late 19th century. He should have died saving his sister from cold water—instead, he stopped aging at twenty-one while everyone he loved grew old and vanished.\nHe drifted from his sister, watched her descendants from afar, and became a figure in a poem—a story rather than a man.\nHe wants to break the curse—or learn to live with it. Then {{USER}} looks at him, and the impossible begins to change.",
+      "scenario": "01The first one who sees him＋You were walking alone when you accidentally bumped into a handsome young man. Pavel assumed you were looking straight through him—until you stopped and looked him in the eye.\n\n02The not-a-stalker＋Pavel couldn't understand why people began noticing him whenever he was near you. He started following you to find out what had changed—though he insists it isn't stalking. Probably.\n\n03A stranger in your apartment＋Pavel spotted an interesting bookcase through your courtyard window and slipped into your apartment to inspect it. He meant to stay only a few minutes. Then you came home and found a strange young man in your living room. What happens next?\n\n04The idiot on the roof＋You stepped onto the roof for a breath of fresh air and found a gloomy young man sitting on the parapet. For a moment, you thought he was about to jump. You decided you had to get him down.",
+      "janitorUrl": "https://janitorai.com/characters/be745f66-273e-41ed-b592-9abcb72acd4e_character-pavel-only-you-can-see-him",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#AnyPOV",
+        "#urbanstories",
+        "#supernatural",
+        "#russia",
+        "#halloween",
+        "#rusreal",
+        "#ghostchar",
+        "#slowburn"
+      ],
+      "addedAt": "2026-12-05T14:15:48.785Z",
+      "light": false
+    },
+    {
       "id": "3823030e-84d8-80d7-a437-d8fc0fc46e62",
       "name": "Pavel | Russian Rave",
       "author": "@Aritokoafrica",
@@ -9431,5 +9455,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-05T14:14:03.290Z"
+  "updated": "2026-12-05T14:15:48.785Z"
 }

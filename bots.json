@@ -9772,8 +9772,7 @@
         "#musicmania2"
       ],
       "addedAt": "2026-12-26T18:05:29.179Z",
-      "light": false,
-      "noCard": true
+      "light": false
     },
     {
       "id": "d0ad1cae-aa08-40f9-b88d-19d5eae4d35c",
@@ -10707,5 +10706,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T18:45:33.652Z"
+  "updated": "2026-12-26T19:17:06.769Z"
 }

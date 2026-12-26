@@ -2333,6 +2333,27 @@
       "light": true
     },
     {
+      "id": "2025587a-8239-4d96-8eb4-4dfd84877165",
+      "name": "Egor Smirnov — Dependent",
+      "author": "@rinkawika",
+      "authorUrl": "https://janitorai.com/profiles/19bc1f33-38ee-4ff7-a4ab-b38091b6bfdf_profile-of-rinkawika",
+      "image": "images/Egor_Smirnov_Dependent.png",
+      "description": "“Your friend Egor, who’d rather look like a total asshole than admit he’s drowning.”\n\nEgor grew up in a grey panel building without a mother and with a drinking father. His grandmother raised him; she died when he was 15, and he still carries her small faded photo in his chest pocket. Now 21, he lives alone in her apartment, works at a tire shop, and moves in circles: holding on, withdrawal, relapse, disappearing. His best friend Denis is still trying to pull him out.",
+      "scenario": "scenarios\n\n1. After a relapse, Denis locks Egor in the garage, leaving {{user}} with him. Egor sees her presence as betrayal, forcing a confrontation over accumulated resentment and distrust.\n\n2. On a winter evening, four days clean, Egor walks home from the grocery store with {{user}}. He gives her half his earnings so he won't spend them, then asks to stay at her place — his apartment is too quiet, and his drunk father called about the garage keys.\n\n3. Egor returns after three months in rehab. A winter evening, a stairwell, red roses, and a wordless question: will you take him back, or is it better for him to leave?\n\n4. A quiet winter day. {{user}} helps Egor clean out his late grandmother's apartment — boxes, dusty shelves, a tin box of old photos. He hasn't touched her things since the funeral. The apartment is cold, and every object brings back memories.",
+      "janitorUrl": "https://janitorai.com/characters/f336ffa0-0531-4e3d-8aa3-4a66d23c1ff5_character-egor-smirnov-dependent",
+      "tags": [
+        "#Male",
+        "#Angst",
+        "#DeadDove",
+        "#holidays2025",
+        "#musicmania2",
+        "#rusreal",
+        "#russia"
+      ],
+      "addedAt": "2026-12-26T18:20:23.466Z",
+      "light": false
+    },
+    {
       "id": "36f3030e-84d8-806c-8cbd-f08792267cbe",
       "name": "Egor Smolov | I love you",
       "author": "@Нану",
@@ -10573,5 +10594,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T18:18:56.611Z"
+  "updated": "2026-12-26T18:20:23.467Z"
 }

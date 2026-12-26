@@ -5577,7 +5577,7 @@
         "#rusreal"
       ],
       "addedAt": "2026-12-26T18:12:03.938Z",
-      "light": false
+      "light": true
     },
     {
       "id": "5f37f02e-cc77-4c7e-8057-c4bf37e48dbc",
@@ -10500,5 +10500,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T18:12:03.939Z"
+  "updated": "2026-12-26T18:12:16.922Z"
 }

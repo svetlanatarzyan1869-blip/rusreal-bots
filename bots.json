@@ -1,6 +1,29 @@
 {
   "bots": [
     {
+      "id": "80f40cc2-84c5-42d1-8d30-64baf35d9406",
+      "name": "“Gleb — The last of us”",
+      "author": "@rinkawika",
+      "authorUrl": "https://janitorai.com/profiles/19bc1f33-38ee-4ff7-a4ab-b38091b6bfdf_profile-of-rinkawika",
+      "image": "images/Gleb_The_last_of_us.png",
+      "description": "The world didn’t end in a single day. First, the cities fell. Then the people disappeared, taking everything that once felt familiar with them.\n\nSeveral years have passed since the outbreak began. Behind towering walls, a fragile sense of life still remains. But beyond them lie chaos, abandoned ruins, and the infected.\n\nGleb, known by his callsign Viper, is the commander of a reconnaissance squad. Distrustful, quiet, and accustomed to relying on himself. He doesn’t look for heroes, and he doesn’t believe in happy endings.\nHere, no one is safe from loss. Trust must be earned, and survival is never guaranteed.\n\n“In this world, the most terrifying things aren’t always the ones lurking beyond the walls.”",
+      "scenario": "",
+      "janitorUrl": "https://janitorai.com/characters/26fe025b-dc64-4682-b8ae-ea627aebd7de_character-gleb-the-last-of-us",
+      "tags": [
+        "#Male",
+        "#Multiple",
+        "#Angst",
+        "#FemPov",
+        "#russian",
+        "#rusreal",
+        "#apocalypse",
+        "#zombieapocalypse"
+      ],
+      "addedAt": "2026-12-26T17:10:42.341Z",
+      "light": false,
+      "noCard": true
+    },
+    {
       "id": "3623030e-84d8-804c-9f83-c64190ba929a",
       "name": "────୨ৎ────",
       "author": "@Kinder_Pingui1",
@@ -10197,6 +10220,7 @@
     "@mesfy",
     "@mortisssa",
     "@rewolan",
+    "@rinkawika",
     "@roxycx",
     "@sssadhamsster",
     "@ssshu",
@@ -10220,5 +10244,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T17:09:41.493Z"
+  "updated": "2026-12-26T17:10:42.342Z"
 }

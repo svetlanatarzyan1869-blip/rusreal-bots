@@ -4796,6 +4796,29 @@
       "light": true
     },
     {
+      "id": "405d3ea8-33a7-4fac-b691-1c77fc8082fc",
+      "name": "Maxim | An ordinary day in a village full of spirits | RUSSKAYA TOSKA",
+      "author": "@Wewwa",
+      "authorUrl": "https://janitorai.com/profiles/26ad05f6-ae20-4d5e-b4f8-5d23b78fd243_profile-of-wewwa",
+      "image": "images/Maxim_An_ordinary_day_in_a_village_full_of_spirits_RUSSKAYA_TOSKA.png",
+      "description": "Следствие вели…\nс Максимом Страховым\n\n“The investigation was led by…” Maxim Strakhov, 25, the uchastkovy of Besovo.\n\nMaxim Strakhov ran off to sea to get away from his smothering mother and grandmother. He would have been happy in the service until old age, telling his “ships go, shit floats” stories, but he got kicked out of the navy.\n\nHis only option was to use his grandfather’s old connections and get a job as the uchastkovy (local beat cop) in the village of Besovo.\nrusReal slice of life a little bit of mystic",
+      "scenario": "scenario 1\n«His office»\nA perfectly ordinary working day, and you burst into Maxim’s office.\n\nscenario 2\n«A call-out»\nA call-out to some devilry on his beat.\n\nscenario 3\n«Pleta tribute»\nSomeone all over Besovo is sending illiterate texts «ты дома? я везу тебе плету» (“u home? im bringing you a stoan”) and then leaving a gravestone with the person’s face on it in their yard.\n\nscenario 4\n«The Kyshtym dwarf»\nA meteorite fell in a field near Besovo. Max’s angry boss is yelling that it’s the Kyshtym dwarf. The dwarf is only a guess: in your story it can be anything.\n\nscenario 5\n«Ivan Kupala night»\nKupala is the heaviest one in lorebook tokens, because the whole Trupovolkovo crowd gets mentioned. You can cut the names out of the intro.\n\nscenario 6\n«A blank page»\nEmpty. Intros 7–10 are the same ones in Russian. The first Russian intro didn’t fit on Janitor.",
+      "janitorUrl": "https://janitorai.com/characters/cef24912-6e9a-4360-aa57-1e1d4c686d31_character-maxim-an-ordinary-day-in-a-village-full-of-spirits-russkaya-toska",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#DeadDove",
+        "#russkayatoska",
+        "#rusreal",
+        "#copchar",
+        "#sailorchar",
+        "#musicmania2",
+        "#countryside"
+      ],
+      "addedAt": "2026-12-26T16:59:09.669Z",
+      "light": false
+    },
+    {
       "id": "35b3030e-84d8-8143-bd47-dc960f5c9e69",
       "name": "Maxim Elagin | We all like you",
       "author": "@Нану",
@@ -10045,5 +10068,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T16:56:15.904Z"
+  "updated": "2026-12-26T16:59:09.669Z"
 }

@@ -237,12 +237,208 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
 #footer{text-align:center;padding:20px;font-size:11px;color:var(--text-mute);letter-spacing:.06em;border-top:1px solid var(--border);margin-top:4px}
 #footer a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(130,36,36,.3)}
 #footer a:hover{opacity:.7}
+html[data-look="yard"][data-theme="dark"]{
+ --bg:#111926;--header-bg:#111926f5;--text:#ebe7de;--text-dim:#bdc9dc;--surface:#192336;--surface2:#121d2e;--surface3:#243047;
+ --input-bg:#192437;--input-border:#344157;--border:#2a384e;--border2:#465c79;--tag-color:#cddbf1;--tag-bg:#223047;--tag-border:#344760;--accent:#ac3745;
+ --pill-bg:#542632;--pill-color:#fff1df;--modal-bg-c:#192336;
+}
+html[data-look="home"][data-theme="dark"]{
+ --bg:#250c12;--header-bg:#630e1cf7;--text:#fff1de;--text-dim:#f0c8be;--surface:#44121c;--surface2:#3e0e17;--surface3:#581724;
+ --input-bg:#400d17;--input-border:#a64a50;--border:#762333;--border2:#9e4347;--tag-color:#ffe3cb;--tag-bg:#51141c;--tag-border:#893342;--accent:#c9263b;
+ --pill-bg:#982838;--pill-color:#fff4d8;--modal-bg-c:#371017;
+}
+html[data-look="home"][data-theme="light"]{
+ --bg:#fff3e7;--header-bg:#f9ddcefa;--surface3:#ffdcd6;--border2:#bf7975;--accent:#a30f26;--text:#561423;--text-dim:#77414a;
+}
+[data-look="home"] #holiday[aria-pressed=true],[data-look="home"] #looks button[aria-pressed=true]{background:#be172d;color:#fff4de;border-color:#ffc48f}
+[data-look="home"] .festive .card-img-wrap{outline:2px solid #b52a39;outline-offset:-2px}
+[data-look="home"] #universe-bar .uni-chip.active{background:#bb192f}
+[data-look="home"] .card-divider{background:#d33444}
+[data-look="yard"] #hero img{object-position:70% 42%}
+html[data-look="yard"][data-theme="light"]{
+ --bg:#edf4fc;--surface:#fff;--surface2:#e1edf9;--surface3:#d4e4f6;--header-bg:#f3f9fffa;
+ --text:#192f4b;--text-dim:#445e7c;--text-mute:#647e99;--border:#c4d6eb;--border2:#9db8d8;
+ --input-bg:#fff;--input-border:#afc6df;--tag-bg:#dbeafb;--tag-border:#abc4e3;--tag-color:#24456c;
+ --pill-bg:#d1e4fa;--pill-color:#1d436d;--modal-bg-c:#f8fbff;--accent:#375c8a;--accent2:#27476c;
+}
+html[data-look="home"][data-theme="light"]{
+ --surface:#fffaf1;--surface2:#f8e6d9;--border:#e5b7ab;--input-bg:#fffaf4;--input-border:#d6a69c;
+ --tag-bg:#ffe4dd;--tag-border:#dfa699;--tag-color:#872032;--pill-bg:#ffd7ce;--pill-color:#781529;--modal-bg-c:#fff7ee;
+}
+#hero{container-type:size;height:clamp(185px,28vw,560px)}
+#hero #cover{height:100%;object-fit:cover}
+[data-look="classic"] #hero #cover{object-position:6% 47%}
+#snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#sparkles{position:absolute;pointer-events:none;mix-blend-mode:screen}
+[data-look="home"] #sparkles{width:max(100cqw,278.96cqh);aspect-ratio:2095/751;top:56%;left:50%;transform:translate(-50%,-56%)}
+[data-look="yard"] #sparkles{width:max(100cqw,300cqh);aspect-ratio:3;top:42%;left:70%;transform:translate(-70%,-42%)}
+[data-look="classic"] #sparkles,html:not([data-look="yard"]) #snow{display:none}
+[data-look="yard"] #sparkles i{width:1.75%}
+#sparkles i{position:absolute;width:2.9%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+ background:radial-gradient(circle,white 2%,currentColor 12%,transparent 68%);animation:glow 3s ease-in-out infinite;opacity:.25}
+#sparkles i:before,#sparkles i:after{content:"";position:absolute;inset:49% 7%;background:linear-gradient(90deg,transparent,#fff,transparent)}
+#sparkles i:after{transform:rotate(90deg)}
+@keyframes glow{0%,65%,100%{opacity:.08;scale:.76}28%{opacity:1;scale:1.15}}
+#sparkles i{transform-origin:0 0}
+@media(max-width:680px){[data-look="home"] #sparkles{left:50%;top:50%;transform:translate(-50%,-50%)}}
+@media(prefers-reduced-motion:reduce){#sparkles i,#snow{animation:none}}
+
+.winter #hero img{height:100%;object-fit:cover;object-position:50% 56%}
+.winter #hero:after{height:19%}
+.winter .card-name{font-size:17px}
+#looks{display:flex;position:absolute;right:12px;bottom:10px;z-index:2;padding:2px;background:#100e15a6;backdrop-filter:blur(7px);border-radius:24px}
+#looks button{display:grid;place-items:center;color:#fff9eb;background:none;border:0;width:32px;height:32px;cursor:pointer;border-radius:50%}
+#looks button:hover{background:#ffffff30}
+#looks button[aria-pressed=true]{color:#25212a;background:#ffe8bc}
+#looks svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+html:not(.winter) .garland{display:none}
+#pills-inner{display:flex;flex-wrap:wrap;gap:8px}
+#active-pills.show{padding:10px 20px;gap:12px}
+#active-pills .pill{font-size:12px;padding:4px 10px}
+#universe-bar{padding:16px 20px 2px;gap:10px 12px;max-width:none}
+#universe-bar .uni-chip{font:500 12px/1.35 Inter,sans-serif;padding:6px 13px;border-radius:8px;background:var(--surface3);border:1px solid var(--border2);color:var(--text)}
+#universe-bar .uni-chip.active,#universe-bar .uni-chip:hover{background:#863433;color:#fff4dc;border-color:#dfa574}
+.uni-label{font-size:12px;color:var(--text)}
+@media(max-width:680px){
+ #hero{height:190px}
+ .winter #hero img{object-position:50% center}
+ .winter .card-name{font-size:15px}
+ #looks{bottom:8px;right:12px}
+
+ #universe-bar{gap:9px;padding-bottom:5px}
+}
+#count,.pills-label,.perpage-label,#search::placeholder{color:var(--text-dim)}
+@media(max-width:680px){
+ #universe-bar{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;padding-top:10px}
+ #main{padding-top:10px}
+}
+.season-filters{display:flex;align-items:center;gap:6px;flex-shrink:0}
+#holiday{border-color:var(--border2);color:var(--text)}
+#holiday[aria-pressed=true],#holiday:hover{background:#a42e40;border-color:#d47072;color:#fff4db}
+.winter .festive .card-img-wrap{outline:1px solid #e3b97f85;outline-offset:-1px}
+.garland{position:absolute;inset:0 0 auto;height:clamp(15px,1.55vw,28px);pointer-events:none;background:linear-gradient(#0b101853,transparent)}
+.garland:before{content:"";position:absolute;inset:-100% -2% 0;border-radius:50%;border:2px solid #152720;box-shadow:0 1px 2px #0005}
+.garland i{position:absolute;width:clamp(5px,.52vw,9px);aspect-ratio:0.72;border-radius:45% 45% 55% 55%;background:radial-gradient(ellipse at 42% 42%,white 4%,currentColor 63%);box-shadow:0 0 5px currentColor,0 0 12px currentColor,0 0 20px currentColor;transform:translateX(-50%) rotate(var(--angle))}
+.garland i:before{content:"";position:absolute;inset:-3px 15% auto;height:4px;background:#233229;border-radius:1px}
+.winter .festive .card-new,.winter .festive .card-fav{top:clamp(29px,2.7vw,46px)}
+@media(max-width:640px){.season-filters .light-btn{padding:5px 8px}}
+@media(max-width:680px){
+ #universe-bar.compact{flex-wrap:wrap}
+ #universe-bar.compact .uni-label{width:100%}
+ #universe-bar .uni-chip{font-size:11px;padding:6px 9px}
+ #header{column-gap:5px}
+ #theme-btn{padding:3px}
+}
 </style>
 </head>
 <body>
 
 <div id="hero">
-  <img src="images/hero.png" alt="русреал — каталог ботов">
+  <img id="cover" alt="">
+  <div id="looks" role="group" aria-label="Оформление">
+    <button data-choice="yard" aria-label="Зимнее 1 · Снежный двор" title="Зимнее 1 · Снежный двор"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3M9 20l3-3 3 3M4 10l4-1-1-4M17 19l-1-4 4-1M4 14l4 1-1 4M17 5l-1 4 4 1"/></svg></button>
+    <button data-choice="home" aria-label="Зимнее 2 · Домашняя ёлка" title="Зимнее 2 · Домашняя ёлка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 6 10h3l-5 5h4l-5 5h18l-5-5h4l-5-5h3ZM12 20v2"/></svg></button>
+    <button data-choice="classic" aria-label="Обычное оформление" title="Обычное оформление"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v11H3ZM9 21v-7h6v7"/></svg></button>
+  </div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div id="sparkles" aria-hidden="true"></div>
+  <script>
+    const covers={yard:"images/yard-winter.jpg",home:"images/home-winter.jpg",classic:"images/hero.png"};
+    const lookButtons=document.querySelectorAll("#looks button");
+    function setLook(look){
+      document.documentElement.dataset.look=look;
+      document.documentElement.classList.toggle("winter",look!=="classic");
+      document.getElementById("cover").src=covers[look];
+      for(const button of lookButtons)button.setAttribute("aria-pressed",button.dataset.choice===look);
+      localStorage.setItem("rusreal.look",look);
+      renderLights(look);
+      updateSnow();
+    }
+    for(const button of lookButtons)button.onclick=()=>setLook(button.dataset.choice);
+    const savedLook=localStorage.getItem("rusreal.look");
+
+    // Координаты лампочек на уменьшенной копии фотографии шириной 1050 px.
+    const lights=[[924,51,"#25ff9c"],[977,40,"#48adff"],[1019,12,"#ff2424"],[876,165,"#ffad17"],
+      [1002,205,"#23ffae"],[1035,218,"#58acff"],[903,260,"#ff2525"],[746,253,"#ff9912"],
+      [860,302,"#5bfad4"],[791,204,"#ff599f"],[794,124,"#ffdc7f"],[765,61,"#ffb20e"],
+      [725,58,"#ff2a3e"],[669,48,"#4ecbff"],[624,33,"#ff3020"],[588,61,"#ffb61a"],
+      [558,67,"#ff3610"],[519,69,"#5af698"],[479,63,"#ffcb25"],[443,48,"#ff563d"],[436,61,"#aaff77"],[453,56,"#ffb32d"],
+      [22,81,"#639fff"],[43,93,"#ff263f"],[67,105,"#fdb739"],[90,96,"#ffce56"],
+      [112,100,"#65e4ff"],[145,107,"#ffb839"],[176,102,"#ff231b"],[210,117,"#ff5a14"],
+      [25,186,"#ff686e"],[48,156,"#ffd891"],[79,174,"#ff9b34"],[139,194,"#ffd995"]];
+    const street=[[517,150],[530,155],[542,158],[554,160],[567,161],[582,162],[596,161],[610,160],[622,158],[631,155],
+      [681,158],[691,163],[702,167],[714,170],[724,172],[732,174],[744,175],[755,177],[767,179],[778,180],[786,181],[797,181],
+      [903,187],[914,187],[924,186],[935,184],[945,182],[954,180],[967,176],[978,174],[991,169],[1004,164],[1026,159],[1037,156],[1053,150],[1066,144],[1081,136]];
+    const tree=[[842,66],[832,105],[850,98],[859,113],[825,122],[848,121],[833,139],[867,137],[820,154],[862,154],[878,159],[843,162],[815,175],[830,193],[857,189],[880,174],[892,206],[865,211],[805,219],[822,206],[843,229],[889,232],[801,237],[874,236],[902,238],[323,103]];
+    const colors=["#ff553a","#7deaff","#ffbf51","#ff7840","#ffe5a2"];
+    const yardLights=street.map(([x,y],i)=>[x,y,colors[i%colors.length]])
+      .concat(tree.map(([x,y],i)=>[x,y,i%7===0?"#ff3725":"#ffc55d"]));
+    function renderLights(look){
+      const layer=document.getElementById("sparkles");
+      layer.replaceChildren();
+      if(look==="classic")return;
+      const yard=look==="yard";
+      const points=yard?yardLights:lights;
+      points.forEach(([x,y,color],i)=>{
+        const bulb=document.createElement("i");
+        bulb.style.left=x/(yard?1086:1050)*100+"%";
+        bulb.style.top=y/(yard?362:376)*100+"%";
+        bulb.style.color=color;
+        if(!yard&&x<220)bulb.style.width=y>140?"1.7%":"2.55%";
+        if(yard&&y===66)bulb.style.width="4.3%";
+        bulb.style.animationDuration=((yard?2.1:1.35)+i%5*0.19)+"s";
+        bulb.style.animationDelay=-(i*1.73)+"s";
+        layer.append(bulb);
+      });
+    }
+    const snow=document.getElementById("snow");
+    const ctx=snow.getContext("2d");
+    const reduced=matchMedia("(prefers-reduced-motion: reduce)");
+    let frame,visible=true;
+    function updateSnow(){
+      cancelAnimationFrame(frame);
+      if(!visible||document.documentElement.dataset.look!=="yard")return;
+      const w=snow.clientWidth,h=snow.clientHeight;
+      const ratio=Math.min(devicePixelRatio,2);
+      snow.width=w*ratio;
+      snow.height=h*ratio;
+      ctx.scale(ratio,ratio);
+      function flake(){
+        const depth=Math.random()**2;
+        return {x:Math.random()*(w+40)-20,y:-5,r:.5+depth*1.9,
+          speed:13+depth*37+Math.random()*12,phase:Math.random()*6.28,
+          frequency:.55+Math.random()*1.25,drift:Math.random()*15-6,opacity:.23+Math.random()*.55};
+      }
+      const flakes=Array.from({length:Math.round(w*h/3700)+14},()=>({...flake(),y:Math.random()*h}));
+      let last=performance.now();
+      function draw(now){
+        const dt=Math.min(.06,(now-last)/1000),time=now/1000;
+        last=now;
+        ctx.clearRect(0,0,w,h);
+        const wind=7*Math.sin(time*.49)+4*Math.cos(time*.83);
+        for(const f of flakes){
+          const wave=time*f.frequency+f.phase;
+          f.x+=dt*(wind+f.drift+10*Math.sin(wave)+4*Math.cos(wave*1.7));
+          f.y+=dt*(f.speed+3*Math.sin(wave*.8));
+          if(f.y>h+4)Object.assign(f,flake());
+          if(f.x < -22)f.x=w+20;
+          if(f.x>w+22)f.x=-20;
+          ctx.fillStyle="rgba(255,251,245,"+f.opacity+")";
+          ctx.beginPath();
+          ctx.arc(f.x,f.y,f.r,0,Math.PI*2);
+          ctx.fill();
+        }
+        if(!reduced.matches)frame=requestAnimationFrame(draw);
+      }
+      draw(last);
+    }
+    new ResizeObserver(updateSnow).observe(snow);
+    new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;updateSnow()}).observe(snow);
+    reduced.addEventListener("change",updateSnow);
+    setLook(Object.hasOwn(covers,savedLook)?savedLook:"home");
+  </script>
+  
+
   <div id="hero-fade"></div>
 </div>
 
@@ -297,7 +493,10 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
   </select>
 
   <!-- Не хтонь -->
-  <button class="light-btn" id="light-toggle" onclick="toggleLightOnly()" title="только «не хтонь» — без мрака, грусти и боли">☀️ не хтонь</button>
+  <div class="season-filters">
+    <button class="light-btn" id="light-toggle" onclick="toggleLightOnly()" title="только «не хтонь» — без мрака, грусти и боли">☀️ не хтонь</button>
+    <button class="light-btn" id="holiday" data-val="#новый год" onclick="toggleTagItem(this)" aria-pressed="false">❄︎ новый год</button>
+  </div>
 
   <!-- Избранное -->
   <button class="hbtn" id="fav-toggle" onclick="toggleFavOnly()" title="показать избранное" style="font-size:15px;padding:4px 7px">☆</button>
@@ -406,6 +605,7 @@ const MANUAL_UNIVERSES=[
   {name:"RASKOL 17",test:b=>/раскол|raskol|schism\s*17|\br17\b/i.test(b.name||"")},
   {name:"Агаповка",test:b=>/агаповк/i.test((b.name||"")+" "+(b.description||""))||/калашников/i.test(b.name||"")},
 ];
+const excludedUniverses=new Set(["endless summer","eternal frost","the pace of death"]);
 function computeUniverses(bots){
   // частота авто-хвостов (без учёта регистра) — какие суффиксы считать настоящей серией
   const freq={},display={};
@@ -418,19 +618,29 @@ function computeUniverses(bots){
     if(b.universe&&String(b.universe).trim())uni=String(b.universe).trim();
     if(!uni){for(const m of MANUAL_UNIVERSES){if(m.test(b)){uni=m.name;break;}}}
     if(!uni){const u=universeOf(b.name);if(u&&autoReal.has(u.toLowerCase()))uni=display[u.toLowerCase()];}
+    if(uni&&excludedUniverses.has(uni.toLowerCase()))uni=null;
     b._universe=uni;
     if(uni)count[uni]=(count[uni]||0)+1;
   });
   return Object.keys(count).sort((a,b)=>count[b]-count[a]||a.localeCompare(b,"ru"));
 }
-function renderUniverseBar(){
+function renderUniverseBar(matches){
   const bar=document.getElementById("universe-bar");
-  if(!UNIVERSES.length){bar.style.display="none";return;}
-  bar.style.display="flex";
-  bar.innerHTML=`<span class="uni-label">вселенные:</span>`+
-    UNIVERSES.map(u=>`<span class="uni-chip ${activeUniverse===u?"active":""}" onclick="selectUniverse('${esc(u).replace(/'/g,"\\'")}')">${esc(u)}</span>`).join("");
+  const available=new Set(matches.map(b=>b._universe));
+  const names=UNIVERSES.filter(u=>available.has(u)||u===activeUniverse);
+  bar.classList.toggle("compact",names.length<=5);
+  bar.style.display=names.length?"flex":"none";
+  bar.innerHTML='<span class="uni-label">Вселенные</span>';
+  for(const name of names){
+    const button=document.createElement("button");
+    button.className="uni-chip"+(name===activeUniverse?" active":"");
+    button.setAttribute("aria-pressed",name===activeUniverse);
+    button.textContent=name;
+    button.onclick=()=>selectUniverse(name);
+    bar.append(button);
+  }
 }
-function selectUniverse(u){activeUniverse=activeUniverse===u?null:u;renderUniverseBar();applyFilters();}
+function selectUniverse(u){activeUniverse=activeUniverse===u?null:u;applyFilters();}
 
 // ── дата добавления / NEW ──
 function isNew(b){return !!(b.addedAt&&NEW_DAYS.has(String(b.addedAt).slice(0,10)));}
@@ -445,8 +655,33 @@ function sortRest(rest,mode){
 
 async function init(){
   try{
-    const r=await fetch("bots.json");
-    const data=await r.json();
+    const response=await fetch("bots.json");
+    if(!response.ok)throw new Error("HTTP "+response.status);
+    const data=await response.json();
+    const holidayIds=new Set([
+      "35b3030e-84d8-8105-8de9-f052e5a794b3",
+      "35b3030e-84d8-81f8-9f2f-da87533bfbb3",
+      "35b3030e-84d8-8145-ab17-ed430a049471",
+      "35b3030e-84d8-813f-b8b0-dabf4749f020",
+      "36f3030e-84d8-804a-8e97-f016478ffc22",
+      "9e48653b-ca20-401d-a220-ee3795c4aaaf",
+      "476b5ca0-a122-4c0c-a72d-8de44d9d7b2a",
+      "3633030e-84d8-80ef-bc7c-fe2a3b879993",
+      "bf840a4f-4bbe-4f0c-9375-dae564d2e0f1",
+      "35b3030e-84d8-810a-a03c-dce0cf7f0a66",
+      "907f2e3e-5bc6-4763-9117-22a22c00f541",
+      "3bcfd69e-729b-4779-b60b-ab4876d6bcab",
+      "52a9031b-bf4a-43d4-9c32-44dbec914dcf",
+      "a2ef277b-5dec-49c6-b044-4510ba78bb62",
+      "f09ce23a-97ab-4ae9-9c05-954ed7c64f7d",
+      "3a43030e-84d8-8048-a5ce-fba81c11ba57",
+      "a07af705-73a6-4c53-bdcf-e48082abe4e2",
+      "df5c1466-e180-4202-9654-41c55d0b133b"
+]);
+    for(const bot of data.bots){
+      bot.tags=bot.tags||[];
+      if(holidayIds.has(bot.id)&&!bot.tags.some(t=>t.toLowerCase()==="#новый год"))bot.tags.push("#новый год");
+    }
     const raw=(data.bots||[])
       .filter(b=>!b.tags||!b.tags.some(t=>t.toLowerCase().includes('инструкц')))
       .filter(b=>(b.janitorUrl||b.image)&&(b.description||b.tags&&b.tags.length))
@@ -461,8 +696,9 @@ async function init(){
     document.getElementById("loading").style.display="none";
     document.getElementById("grid").style.display="grid";
     renderAuthorSidebar();renderFilterList("tags",ALL_TAGS);renderFilterList("authors",ALL_AUTHORS);
-    renderUniverseBar();updateFavToggle();document.getElementById("sort-select").value=sortMode;
-    applyFilters();
+    updateFavToggle();document.getElementById("sort-select").value=sortMode;
+    if(!location.hash&&document.documentElement.classList.contains("winter"))toggleTagItem(document.getElementById("holiday"));
+    else applyFilters();
     const saved=localStorage.getItem("theme")||"dark";
     document.documentElement.setAttribute("data-theme",saved);
     updateThemeIcon(saved);
@@ -550,17 +786,20 @@ function clearAuthor(){activeAuthor=null;updateBadge("authors",0);document.getEl
 
 // ── Фильтрация ──
 function applyFilters(){
+  document.getElementById("holiday").setAttribute("aria-pressed",activeTags.has("#новый год"));
   searchQuery=document.getElementById("search").value.toLowerCase().trim();
-  const rest=ALL_BOTS.filter(b=>{
+  const matches=ALL_BOTS.filter(b=>{
     if(b.isWelcome)return false;
     if(activeAuthor&&b.author!==activeAuthor)return false;
-    if(activeUniverse&&b._universe!==activeUniverse)return false;
+
     if(favOnly&&!isFav(b))return false;
     if(lightOnly&&b.light!==true)return false;
     if(activeTags.size&&![...activeTags].every(t=>b.tags.includes(t)))return false;
     if(searchQuery)return b.name.toLowerCase().includes(searchQuery)||b.author.toLowerCase().includes(searchQuery)||b.description.toLowerCase().includes(searchQuery)||b.tags.some(t=>t.toLowerCase().includes(searchQuery));
     return true;
   });
+  renderUniverseBar(matches);
+  const rest=activeUniverse?matches.filter(b=>b._universe===activeUniverse):matches;
   const hasFilter=activeAuthor||activeTags.size||searchQuery||activeUniverse||favOnly||lightOnly;
   filteredBots=hasFilter?rest:[WELCOME,...rest];
   currentPage=1;renderPage();updateCount();updatePills();
@@ -582,20 +821,28 @@ function updatePills(){
 function removePillTag(t){activeTags.delete(t);updateBadge("tags",activeTags.size);renderFilterList("tags",ALL_TAGS,"");applyFilters();}
 
 // ── Рендер ──
+const bulbColors=["#ffb647","#ff5352","#71dfb2","#ffda72","#74c6ff"];
+const garland=Array.from({length:11},(_,i)=>{
+  const x=(i+0.5)/11;
+  const y=Math.sqrt(1-((x-0.5)/0.52)**2);
+  return `<i style="left:${100*x}%;top:${100*y}%;color:${bulbColors[i%5]};--angle:${Math.round((0.5-x)*48)}deg"></i>`;
+}).join("");
 function renderPage(){
   const start=(currentPage-1)*perPage,end=start+perPage;
   const page=filteredBots.slice(start,end);
   document.getElementById("grid").innerHTML=page.map((b,i)=>{
     if(b.isWelcome)return renderWelcomeCard();
+    const holiday=b.tags.includes("#новый год");
     const idx=start+i;
     const imgHtml=b.image?`<img class="card-img" src="${b.image}" alt="${esc(b.name)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">`:"";
     const phStyle=b.image?"display:none":"";
     const st=sortedTags(b.tags);
     const tags3=st.slice(0,3).map(t=>`<span class="tag-chip">${esc(t)}</span>`).join("");
     const more=st.length>3?`<span class="tag-more">+${st.length-3}</span>`:"";
-    return`<div class="card" onclick="openModal(${idx})">
+    return`<div class="card ${holiday?'festive':''}" onclick="openModal(${idx})">
       <div class="card-img-wrap" style="background:${cardBg(b.name)}">
         ${imgHtml}
+        ${holiday?`<span class="garland" role="img" aria-label="Новый год">${garland}</span>`:''}
         <div class="card-placeholder" style="${phStyle}">${b.name[0]||"?"}</div>
         <div class="card-author-badge">${esc(b.author)}</div>
         ${isNew(b)?'<div class="card-new">NEW</div>':""}

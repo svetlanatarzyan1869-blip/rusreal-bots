@@ -39,7 +39,7 @@ jobs:
           for name in ("index.html", "admin.html", "bots.json", ".nojekyll"):
               shutil.copyfile(name, site / name)
 
-          images = {Path("images") / name for name in ("cover.png", "hero.png", "logo.png", "welcome.jpg")}
+          images = {Path("images") / name for name in ("cover.png", "hero.png", "yard-winter.jpg", "home-winter.jpg", "logo.png", "welcome.jpg")}
           for bot in json.loads(Path("bots.json").read_text())["bots"]:
               image = bot.get("image") or ""
               if image.startswith("images/"):

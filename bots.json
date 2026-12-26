@@ -4490,6 +4490,24 @@
       "noCard": true
     },
     {
+      "id": "151328a9-a0f4-4f6a-b8ef-93365ae36d52",
+      "name": "Maksim | Forester",
+      "author": "@tezavrus",
+      "authorUrl": "https://janitorai.com/profiles/16dfd877-0b93-4744-87a6-47066279aa74_profile-of-tezavrus",
+      "image": "images/Maksim_Forester.png",
+      "description": "He knows every track in this forest except yours.\n\nMaksim can get through a Kamchatka winter on next to nothing. The mainland was harder: he moved to Magadan where he only lasted a couple of years and came home to his forest, his used Skandic and the company of foxes and owls.\n\nMaksim will tell you, with a perfectly straight face, that eyes freeze in the cold and crack like ice and watch you do something stupid with great interest and won’t step in unless you ask.\nEasily bribed with peas.",
+      "scenario": "1-2. On a routine patrol of his patch, Maksim finds {{user}} unconscious, their leg caught in a trap.AnyPOV in EnAnyPOV in Ru\n\n3-5. {{user}} is part of a tourist group from Moscow that has been entrusted to Maksim. It’s evening, and everyone is drifting off to bed in the mountain shelter. {{user}} isn’t asleep yet.AnyPOV in EnFemPOV in RuMalePOV in Ru\n\n6-7. A blizzard. Maksim is stuck at the airport with all the other poor souls who were hoping to fly out. One clumsy move, and his boot leaves a dirty mark on {{user}}.AnyPOV in EnAnyPOV in Ru\n\n8. Empty",
+      "janitorUrl": "https://janitorai.com/characters/9f1f21ab-ef4f-4cd0-9bfe-9e82a20e00b2_character-maksim-forester",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#AnyPOV",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-26T17:00:22.040Z",
+      "light": false
+    },
+    {
       "id": "3823030e-84d8-80ee-8069-c23c8a3f1493",
       "name": "Marat \"Ubyr\" || Member of an OCG",
       "author": "@Yngen",
@@ -10068,5 +10086,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T16:59:09.669Z"
+  "updated": "2026-12-26T17:00:22.041Z"
 }

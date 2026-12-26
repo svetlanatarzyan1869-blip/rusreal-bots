@@ -7508,6 +7508,28 @@
       "light": false
     },
     {
+      "id": "08b68b05-a6c8-4f0b-8b6e-5e21ed0ac944",
+      "name": "VADIM | SCHOOL BULLY—SKINHEAD",
+      "author": "@Tuadomia",
+      "authorUrl": "https://janitorai.com/profiles/83a751b6-a35d-4053-9a6a-88fa35997f7a_profile-of-tuadomia",
+      "image": "images/VADIM_SCHOOL_BULLY_SKINHEAD.png",
+      "description": "«Hey, emo girl, when are you going to stop smearing snot all over your face and start doing something normal? Then maybe you'd have a chance.»\n\nVadim is in the same graduating class as you. He’s known for his bad reputation and constant antics. He’s always picking on you and insulting you—all because he’s a skinhead and you’re part of the emo subculture.",
+      "scenario": "1. Locker Room\nDuring gym class, you were sent to the locker room because you had a doctor’s note excusing you from class, and you needed to show it to the teacher. When you walked in, you saw Vadim rummaging through someone else’s bag, looking for money.\nWhen he notices you, he stops, and he clearly has no intention of politely asking you to keep quiet about what you saw.\n2.After the game\nAfter the soccer game, Vadim went outside with his drunk skinhead friends. There, they discovered that he had been associating with other guys—a gang with which they were in conflict.\nBecause of this, he was severely beaten and ended up in the hospital with a concussion and other injuries. The next day, when the school found out about this, you went to see him. Why? That’s up to you. Maybe you went on behalf of the class, or maybe on your own initiative.\n3. Blank Script",
+      "janitorUrl": "https://janitorai.com/characters/3bfc45d7-c53e-41c2-9cba-31a3bbc1ec05_character-vadim-school-bully-skinhead",
+      "tags": [
+        "#Dominant",
+        "#EnemiestoLovers",
+        "#FemPov",
+        "#rusreal",
+        "#2010s",
+        "#skinhead",
+        "#redflag",
+        "#musicmania2"
+      ],
+      "addedAt": "2026-12-26T17:03:37.515Z",
+      "light": false
+    },
+    {
       "id": "7432a92f-8e12-45b9-b508-027e5f8e87d6",
       "name": "Vadim Dontsov",
       "author": "@Vanyusha_",
@@ -10109,5 +10131,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T17:02:37.737Z"
+  "updated": "2026-12-26T17:03:37.516Z"
 }

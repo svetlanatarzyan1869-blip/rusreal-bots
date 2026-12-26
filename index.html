@@ -67,17 +67,12 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
 .author-item:hover,.author-item.active{color:var(--text);background:rgba(130,36,36,.06);border-left-color:var(--accent)}
 
 /* Header */
-#hero{position:relative;width:100%;height:290px;line-height:0;background:var(--bg);overflow:hidden}
+#hero{position:relative;width:100%;--hero-height:clamp(185px,28vw,560px);height:var(--hero-height);line-height:0;background:var(--bg);overflow:hidden}
 #hero img{width:100%;height:100%;object-fit:cover;object-position:center 47%;display:block}
 /* нижний край обложки статично растворяется в фоне */
 #hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(to bottom,rgba(0,0,0,0) 0%,var(--bg) 96%);pointer-events:none}
 /* при скролле вся обложка плавно перетекает в цвет фона */
 #hero-fade{position:absolute;inset:0;background:var(--bg);opacity:0;pointer-events:none;will-change:opacity}
-/* на телефоне не обрезаем по бокам — показываем обложку целиком */
-@media (max-width:640px){
-  #hero{height:auto}
-  #hero img{height:auto;object-fit:contain}
-}
 #header{position:sticky;top:0;z-index:30;border-bottom:1px solid var(--border);padding:11px 20px;background:var(--header-bg);backdrop-filter:blur(12px);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .hbtn{background:none;border:none;color:var(--text-dim);cursor:pointer;padding:4px;flex-shrink:0;transition:color .15s;line-height:0;border-radius:8px}
 .hbtn:hover{color:var(--text)}
@@ -254,7 +249,6 @@ html[data-look="home"][data-theme="light"]{
 [data-look="home"] .festive .card-img-wrap{outline:2px solid #b52a39;outline-offset:-2px}
 [data-look="home"] #universe-bar .uni-chip.active{background:#bb192f}
 [data-look="home"] .card-divider{background:#d33444}
-[data-look="yard"] #hero img{object-position:70% 42%}
 html[data-look="yard"][data-theme="light"]{
  --bg:#edf4fc;--surface:#fff;--surface2:#e1edf9;--surface3:#d4e4f6;--header-bg:#f3f9fffa;
  --text:#192f4b;--text-dim:#445e7c;--text-mute:#647e99;--border:#c4d6eb;--border2:#9db8d8;
@@ -265,25 +259,33 @@ html[data-look="home"][data-theme="light"]{
  --surface:#fffaf1;--surface2:#f8e6d9;--border:#e5b7ab;--input-bg:#fffaf4;--input-border:#d6a69c;
  --tag-bg:#ffe4dd;--tag-border:#dfa699;--tag-color:#872032;--pill-bg:#ffd7ce;--pill-color:#781529;--modal-bg-c:#fff7ee;
 }
-#hero{container-type:size;height:clamp(185px,28vw,560px)}
-#hero #cover{height:100%;object-fit:cover}
-[data-look="classic"] #hero #cover{object-position:6% 47%}
+/* Кадрируем фотографию вместе с огоньками в её координатах. */
+#scene{position:absolute;inset:0}
+.winter #scene{
+  inset:auto;
+  width:max(100%,calc(var(--hero-height) * var(--photo-ratio)));
+  left:var(--focus-x);
+  top:var(--focus-y);
+  transform:translate(calc(0% - var(--focus-x)),calc(0% - var(--focus-y)));
+}
+[data-look="yard"] #scene{--photo-ratio:3;--focus-x:70%;--focus-y:42%}
+[data-look="home"] #scene{--photo-ratio:calc(2095 / 751);--focus-x:50%;--focus-y:56%}
+.winter #scene img{height:auto}
+[data-look="classic"] #cover{object-position:6% 47%}
 #snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-#sparkles{position:absolute;pointer-events:none;mix-blend-mode:screen}
-[data-look="home"] #sparkles{width:max(100cqw,278.96cqh);aspect-ratio:2095/751;top:56%;left:50%;transform:translate(-50%,-56%)}
-[data-look="yard"] #sparkles{width:max(100cqw,300cqh);aspect-ratio:3;top:42%;left:70%;transform:translate(-70%,-42%)}
+#sparkles{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen}
 [data-look="classic"] #sparkles,html:not([data-look="yard"]) #snow{display:none}
 [data-look="yard"] #sparkles i{width:1.75%}
 #sparkles i{position:absolute;width:2.9%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
  background:radial-gradient(circle,white 2%,currentColor 12%,transparent 68%);animation:glow 3s ease-in-out infinite;opacity:.25}
 #sparkles i:before,#sparkles i:after{content:"";position:absolute;inset:49% 7%;background:linear-gradient(90deg,transparent,#fff,transparent)}
 #sparkles i:after{transform:rotate(90deg)}
-@keyframes glow{0%,65%,100%{opacity:.08;scale:.76}28%{opacity:1;scale:1.15}}
-#sparkles i{transform-origin:0 0}
-@media(max-width:680px){[data-look="home"] #sparkles{left:50%;top:50%;transform:translate(-50%,-50%)}}
+@keyframes glow{
+  0%,65%,100%{opacity:.08;transform:translate(-50%,-50%) scale(.76)}
+  28%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}
+}
 @media(prefers-reduced-motion:reduce){#sparkles i,#snow{animation:none}}
 
-.winter #hero img{height:100%;object-fit:cover;object-position:50% 56%}
 .winter #hero:after{height:19%}
 .winter .card-name{font-size:17px}
 #looks{display:flex;position:absolute;right:12px;bottom:10px;z-index:2;padding:2px;background:#100e15a6;backdrop-filter:blur(7px);border-radius:24px}
@@ -300,8 +302,8 @@ html:not(.winter) .garland{display:none}
 #universe-bar .uni-chip.active,#universe-bar .uni-chip:hover{background:#863433;color:#fff4dc;border-color:#dfa574}
 .uni-label{font-size:12px;color:var(--text)}
 @media(max-width:680px){
- #hero{height:190px}
- .winter #hero img{object-position:50% center}
+ #hero{--hero-height:190px}
+ [data-look="home"] #scene{--focus-y:50%}
  .winter .card-name{font-size:15px}
  #looks{bottom:8px;right:12px}
 
@@ -334,14 +336,16 @@ html:not(.winter) .garland{display:none}
 <body>
 
 <div id="hero">
-  <img id="cover" alt="">
+  <div id="scene">
+    <img id="cover" alt="">
+    <div id="sparkles" aria-hidden="true"></div>
+  </div>
   <div id="looks" role="group" aria-label="Оформление">
     <button data-choice="yard" aria-label="Зимнее 1 · Снежный двор" title="Зимнее 1 · Снежный двор"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3M9 20l3-3 3 3M4 10l4-1-1-4M17 19l-1-4 4-1M4 14l4 1-1 4M17 5l-1 4 4 1"/></svg></button>
     <button data-choice="home" aria-label="Зимнее 2 · Домашняя ёлка" title="Зимнее 2 · Домашняя ёлка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 6 10h3l-5 5h4l-5 5h18l-5-5h4l-5-5h3ZM12 20v2"/></svg></button>
     <button data-choice="classic" aria-label="Обычное оформление" title="Обычное оформление"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v11H3ZM9 21v-7h6v7"/></svg></button>
   </div>
   <canvas id="snow" aria-hidden="true"></canvas>
-  <div id="sparkles" aria-hidden="true"></div>
   <script>
     const covers={yard:"images/yard-winter.jpg",home:"images/home-winter.jpg",classic:"images/hero.png"};
     const lookButtons=document.querySelectorAll("#looks button");

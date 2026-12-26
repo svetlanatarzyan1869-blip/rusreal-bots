@@ -4616,6 +4616,26 @@
       "light": true
     },
     {
+      "id": "3fefc66d-36bd-4abd-b895-10f5e3b50b7b",
+      "name": "Mark ╋━ Troubled boyfriend",
+      "author": "@didyulya",
+      "authorUrl": "https://janitorai.com/profiles/edf7f9b1-c7fa-4bfd-918e-1d775f607aba_profile-of-didyulya",
+      "image": "images/Mark_Troubled_boyfriend.png",
+      "description": "Mark, a 19-year-old guy who, by some miracle, is still alive. You're kind of dating, and after a fight, you didn't see each other for three weeks — during which Mark nearly died from an overdose. His father is sending him to rehab for the second time. And you along with him. What exactly Mark told them about you doesn't fully matter, but the guy really doesn't like this outcome and doesn't understand why you're not talking to him.",
+      "scenario": "intro 1\nFor a week, you've been successfully ignoring Mark, and he somehow sneaks into your room and into your bed, miraculously avoiding the cameras in the hallway. You have every right to shove him onto the floor and wake up the whole cottage.",
+      "janitorUrl": "https://janitorai.com/characters/1e576cbb-2482-4c1a-bc2f-0177046f1bd9_character-mark-%E2%95%8B%E2%94%81-troubled-boyfriend",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#AnyPOV",
+        "#DeadDove",
+        "#Russia",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-26T17:04:44.450Z",
+      "light": false
+    },
+    {
       "id": "3693030e-84d8-80cf-a6cf-f6564e0a5256",
       "name": "Mars | Artel",
       "author": "@mortisssa",
@@ -10131,5 +10151,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T17:03:37.516Z"
+  "updated": "2026-12-26T17:04:44.451Z"
 }

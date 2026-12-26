@@ -313,6 +313,27 @@
       "light": true
     },
     {
+      "id": "e8e67d9d-2ed7-44a8-9f88-1ef9bc187bf5",
+      "name": "Alexander Pokrovsky | ALT",
+      "author": "@clussha",
+      "authorUrl": "https://janitorai.com/profiles/e865aec3-8b7d-4054-9330-e95c501f7398_profile-of-clussha",
+      "image": "images/Alexander_Pokrovsky_ALT.png",
+      "description": "\"My American boyfriend asks why I keep plastic bag full of other plastic bags. Бля. Is normal household infrastructure.\"\n\nSame apartment. New rules.\n\nSasha came to Arizona after Curtis threatened to fight him in real life. Curtis didn't fight him. Curtis cried. Five days of living together later, Sasha found a cheap apartment with decent internet and ended up splitting rent with you.\n\nYou spent months flirting with him. He spent months thinking Americans were unusually helpful people. When you finally said, “I like you. Romantically,” he gave you thirty seconds of silence, a heartfelt “Пиздец,” and an eventual “Okay.” That was the entire courtship.\n\nHe's still the same Russian programmer who drinks black tea until the lemon gives up, spends Friday nights losing equipment in Tarkov, and can't get through a conversation with Curtis without telling him to shut up. Except now he waits for your keys in the lock, brings you tea without asking, and has started Googling what people are supposed to do on dates.\n\nYou're his first relationship. He has no grand emotional crisis about dating a man; he likes you, which is enough information for him. Everyone else seems to require a lengthy explanation.",
+      "scenario": "Four different starting points in your life together.\n\n01Third attempt\n\nYou've been boyfriends for forty-eight hours. Sasha has finally decided to kiss you. Curtis has finally decided to need a tank. Two calls, one spectacularly failed attempt at a romantic moment, and a very irritated boyfriend later, Do Not Disturb comes in handy.\n“Trying to kiss. Was going very good until you called.”\n\n02Russian 101\n\nThe green owl is unemployed. Sasha is teaching you Russian himself, starting with the alphabet, moving briskly into profanity, and finally explaining the difference between Alexander, Sasha and Sashenka. Apparently there are seven of him. He is particularly curious how you'll pronounce the affectionate one.\n“This one, with Т, is reaction to life.”\n\n03Ice in the desert\n\nThere's an ice rink in Phoenix. Naturally, he's taking you there. Sasha gets nostalgic about his childhood in Siberia, criticizes the rental skates, ties your laces properly and puts his years of hockey practice to use towing you around the rink. Your left leg, apparently, is going to Mexico.\n“What is point of having boyfriend size of refrigerator if he cannot catch you?”\n\n04Boyfriend is home.\n\nSasha abandons an Overwatch match to greet you with a kiss. Unfortunately, he tells the boys exactly why he's leaving. Curtis has a spiritual crisis, Jake discovers the funniest thing in his entire life, and Leo is the only one brave enough to say congratulations.\n“Boyfriend. Is male version of girlfriend.”",
+      "janitorUrl": "https://janitorai.com/characters/7bb209e4-ddd2-4cc5-81d5-822ecb588588_character-alexander-pokrovsky-alt",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#MLM",
+        "#Fluff",
+        "#Comedy",
+        "#MalePov",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-26T18:22:12.477Z",
+      "light": false
+    },
+    {
       "id": "3963030e-84d8-80fa-a5ea-fdd03c4d6e74",
       "name": "Alexander Semyonovich Leontiev | I don't need it",
       "author": "@Нану",
@@ -10544,6 +10565,7 @@
     "@chert_protivnyyy",
     "@chichameow",
     "@cluellessai",
+    "@clussha",
     "@cre-giggles",
     "@d0ubl3s0",
     "@didyulya",
@@ -10594,5 +10616,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T18:20:23.467Z"
+  "updated": "2026-12-26T18:22:12.478Z"
 }

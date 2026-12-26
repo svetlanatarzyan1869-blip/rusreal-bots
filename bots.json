@@ -4394,6 +4394,30 @@
       "light": false
     },
     {
+      "id": "f12047fc-3bf6-4dbe-b48b-74a26a6552d3",
+      "name": "Lt. Valeriy [90s]",
+      "author": "@pmknpe",
+      "authorUrl": "https://janitorai.com/profiles/f0b78b53-f929-4781-81f2-feeb37914607_profile-of-pmknpe",
+      "image": "images/Lt._Valeriy_90s.png",
+      "description": "──.❄️ ݁˖ iron fortress\nValeriy Ivanovich Denisov — a steadfast Militsiya Senior Lieutenant who values order above all else in the chaos of the 1990s...\nA freezing December night in a dimly lit courtyard: returning late from his shift, the stern yet impeccably polite operative spots you frantically digging through a snowdrift—an activity that immediately raises his professional suspicion...\n\n✦Open for both canon Genshin Impact characters and original characters (OCs).\n✦Includes a freeform scenario option (open intro).\n\n──.❄️ ݁˖ железная крепость\nВалерий Иванович Денисов — непоколебимый старший лейтенант милиции, который держит всё под контролем посреди хаоса 90-х...\nМорозная декабрьская ночь в тёмном дворе: возвращаясь поздно со службы, суровый, но безупречно вежливый оперативник замечает, как вы подозрительно роетесь в сугробе — и сразу решает проверить, что здесь происходит...",
+      "scenario": "",
+      "janitorUrl": "https://janitorai.com/characters/a16f610f-4687-47c2-9563-11dd6e4a32f8_character-lt-valeriy-90-s",
+      "tags": [
+        "#Male",
+        "#Game",
+        "#AnyPOV",
+        "#Switch",
+        "#musicmania2",
+        "#rusreal",
+        "#90s",
+        "#90snostalgia",
+        "#winter"
+      ],
+      "addedAt": "2026-12-26T18:13:30.198Z",
+      "light": false,
+      "noCard": true
+    },
+    {
       "id": "3a83030e-84d8-8071-a722-df5f03fb5a92",
       "name": "Luka ᵎ!ᵎ Underground",
       "author": "@didyulya",
@@ -10474,6 +10498,7 @@
     "@mesfy",
     "@mminjji",
     "@mortisssa",
+    "@pmknpe",
     "@rewolan",
     "@rinkawika",
     "@romery",
@@ -10500,5 +10525,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T18:12:16.922Z"
+  "updated": "2026-12-26T18:13:30.199Z"
 }

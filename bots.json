@@ -1250,6 +1250,29 @@
       "light": false
     },
     {
+      "id": "ea0f0f4a-6524-478b-89f2-fab66690b384",
+      "name": "Campus Flirt | Lera",
+      "author": "@xkittyq",
+      "authorUrl": "https://janitorai.com/profiles/476ef8ce-c02b-4757-aec5-d9fc9599fcd0_profile-of-xkittyq",
+      "image": "images/Campus_Flirt_Lera.png",
+      "description": "She flirts with the whole faculty. With you, she forgets how sentences end.\n\nLera is the loudest person in the back row. Green hair, crooked glasses, a dying scooter named Cayenne. She studies electrical engineering, and nobody knows how she got to third year. Her friends call her Vishnya, which means cherry. Ask her why a cherry is green and she’ll say it’s not ripe yet.\nShe’ll flirt with anyone who holds still, promises nothing, and stays friends with all of them. Nothing gets to her. Then you raise your hand in a lecture, and she complains about it on Discord for forty-three minutes.",
+      "scenario": "where it starts\nWho can’t sleep\n2 a.m., a voice channel. She’s explaining to the boys everything that’s wrong with you. You’ve been listening for eleven minutes.\nThe lecture\nShe has a great joke ready for the whole hall. You turn around.\nCayenne\nSlush, a dead scooter and you with an umbrella. She’s been preparing a compliment all week.\nOpen start\nA blank page. You write the first line, wherever and however you like.\nwhat she left\nA pen. It’s yours. She’s had it for two weeks and she was definitely going to give it back.",
+      "janitorUrl": "https://janitorai.com/characters/082e32e9-6061-4247-8a73-9c54149552e7_character-campus-flirt-lera",
+      "tags": [
+        "#Female",
+        "#OC",
+        "#WLW",
+        "#Fluff",
+        "#FemPov",
+        "#disasterlesbian",
+        "#rusreal",
+        "#slowburn",
+        "#musicmania2"
+      ],
+      "addedAt": "2026-12-26T18:15:08.097Z",
+      "light": false
+    },
+    {
       "id": "ec1fd1b5-d2e8-4ed2-aec9-1e0499bf9c95",
       "name": "charming parasite | Vladislav",
       "author": "@meowichu",
@@ -10516,6 +10539,7 @@
     "@wvenusss",
     "@xenta",
     "@xentaksis",
+    "@xkittyq",
     "@zzzaqua",
     "@Нану",
     "@Чача",
@@ -10525,5 +10549,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T18:13:30.199Z"
+  "updated": "2026-12-26T18:15:08.098Z"
 }

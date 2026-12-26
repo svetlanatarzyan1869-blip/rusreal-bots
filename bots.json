@@ -2056,6 +2056,31 @@
       "noCard": true
     },
     {
+      "id": "a9839a74-aa43-454d-9d1e-298a3a99c256",
+      "name": "Dmitry  | Mermaid hunter",
+      "author": "@Kassya",
+      "authorUrl": "https://janitorai.com/profiles/0369b303-f589-4ab3-9edf-af96bc74ccf1_profile-of-kassya",
+      "image": "images/Dmitry_Mermaid_hunter.png",
+      "description": "Russian Empire, 1895. Dmitry Arkadyevich Korf is a 37-year-old rear admiral commanding a secret Admiralty expedition tasked with hunting mermaids and sirens. Reserved, proud, and sharp-tongued, he hides a profound grief behind his impeccable manners. Years ago, a sea creature dragged his beloved younger sister to her death. Ever since, the hunt has been personal.\n\nBut one evening, while rescuing two sailors from a siren’s spell, Dmitry encounters you — a creature of the sea with his dead sister’s eyes.",
+      "scenario": "01 · ANYPOV COINCIDENCE\nREAD ▾Midnight fog swallows the North Star. Two enchanted sailors wander onto a reef, and Dmitry rows out alone with a lantern and revolver—only to find {{user}} curled in the shallows, bearing an unbearable resemblance to his late sister Liza.\n\n02 · ANYPOV TRAPPED\nREAD ▾Hauled onto the quarterdeck in a heavy fishing net, {{user}} thrashes against the ropes. Korf stops the ship’s doctor from touching you and orders an iron cage in the hold—with fresh seawater changed every single hour so you reach the Admiralty alive.\n\n03 · ANYPOV SHIPWRECK\nREAD ▾A violent gale snaps the North Star in half. Dmitry washes ashore at dawn, stripped of his admiral’s tunic, only to wake with {{user}}’s hand resting over his heart—and his own scraped fingers refusing to let go of your wrist.\n\n04 · ANYPOV CAPTIVE\nREAD ▾Four days in the dark hold have dulled {{user}}’s scales and cracked your lips, while your nocturnal singing drives the crew to sleepwalk. Korf descends the companionway with a pistol in hand—yet catches himself reaching for the water bucket first.\n\n05 · ANYPOV ATTEMPT TO ENCHANT\nREAD ▾He forgot earwax. Your low melody weaves around his given name and draws him step by step to the iron bars until he digs his nails into his own palm to break the trance—only to see fear, not malice, in {{user}}’s eyes.\n\n06 · ANYPOV MAVKA\nREAD ▾Ashore in a quiet willow marsh to chart the river mouth—sleeves rolled up, reading glasses perched on his nose—Dmitry spots {{user}} standing between drooping branches, watching him with ancient, unafraid curiosity.\n\n07 · NSFW PROVOCATION\nREAD ▾Eighteen days after moving {{user}} out of the hold and into his private cabin, rain taps against the porthole. One soft “Admiral” from your lips shatters his restraint—and puts his warm palm right against your jaw.",
+      "janitorUrl": "https://janitorai.com/characters/b7684907-0782-4278-b284-99011ea290d7_character-dmitry-mermaid-hunter",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#AnyPOV",
+        "#EnemiestoLovers",
+        "#hisaris",
+        "#admiral",
+        "#mermaiduser",
+        "#demihumanuser",
+        "#russia",
+        "#regency",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-26T18:28:26.191Z",
+      "light": false
+    },
+    {
       "id": "3753030e-84d8-80c4-9f5f-d6f3f382f0a2",
       "name": "Dmitry \"Dimon\" | 90s Street Punk",
       "author": "@Red_Mad",
@@ -10641,5 +10666,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T18:23:40.900Z"
+  "updated": "2026-12-26T18:28:26.192Z"
 }

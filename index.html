@@ -328,8 +328,67 @@ html:not(.winter) .garland{display:none}
  #universe-bar.compact{flex-wrap:wrap}
  #universe-bar.compact .uni-label{width:100%}
  #universe-bar .uni-chip{font-size:11px;padding:6px 9px}
- #header{column-gap:5px}
- #theme-btn{padding:3px}
+}
+#tools-toggle,#quick-filters{display:none}
+#catalog-tools{display:contents}
+@media(max-width:900px){
+  #header{
+    --bar-color:var(--bg);
+    background:var(--bar-color);backdrop-filter:none;
+    padding:6px 12px;gap:8px;flex-wrap:nowrap;
+  }
+  [data-look="home"][data-theme="dark"] #header{--bar-color:#630e1c}
+  [data-look="home"][data-theme="light"] #header{--bar-color:#f9ddce}
+  /* Safari показывает часть страницы за свёрнутой адресной строкой. */
+  #hero{z-index:31}
+  #header::before{
+    content:"";position:absolute;bottom:calc(100% - 1px);left:0;right:0;
+    height:calc(110px + env(safe-area-inset-top,0px));background:var(--bar-color);pointer-events:none;
+  }
+  #header .logo{font-size:17px}
+  #header .search-wrap{min-width:0;max-width:none}
+  #search{height:36px;font-size:16px;padding:5px 10px 5px 31px}
+  #search::placeholder{font-size:12px}
+  #header>.hbtn{width:36px;height:38px;display:grid;place-items:center}
+  #tools-toggle{position:relative;color:var(--text);background:var(--input-bg);border:1px solid var(--border2);border-radius:11px}
+  #tools-toggle[aria-expanded="true"]{background:var(--accent);color:white}
+  #tools-toggle.has-filters::after{content:"";position:absolute;top:3px;right:3px;width:6px;height:6px;border-radius:50%;background:#e75858}
+  #catalog-tools{
+    display:none;position:absolute;top:100%;left:0;right:0;background:var(--bar-color);
+    border-bottom:1px solid var(--border2);box-shadow:0 10px 16px #0002;
+    padding:9px 14px 14px;align-items:center;gap:10px;flex-wrap:wrap;
+    max-height:72vh;max-height:72dvh;overflow-y:auto;overscroll-behavior:contain;
+  }
+  #tools-toggle[aria-expanded="true"]+#catalog-tools{display:flex}
+  #catalog-tools .filter-group{position:static}
+  #catalog-tools .filter-search input::placeholder,#catalog-tools .filter-clear{color:var(--text-dim)}
+  #catalog-tools .filter-panel{position:static;width:100%;box-shadow:none}
+  #catalog-tools .filter-group:has(.open){width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+  #catalog-tools .filter-search input{font-size:16px}
+  #catalog-tools .filter-list{max-height:28dvh}
+  #catalog-tools .filter-toggle,#catalog-tools .light-btn,#sort-select,#catalog-tools .hbtn{min-height:34px}
+  #catalog-tools .filter-item,#catalog-tools .filter-clear{min-height:36px}
+  #quick-filters{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;padding:9px 16px;border-bottom:1px solid var(--border)}
+  #quick-filters .light-btn{min-height:32px}
+}
+@media(max-width:640px){
+  #grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .card{min-width:0;scroll-margin-top:55px}
+  .card:hover{transform:none}
+  .card-img-wrap{max-height:max(170px,calc(50svh - 145px))}
+  .card-img{object-position:center 32%}
+  .card-info{padding:5px 1px 2px}
+  .card-name{min-height:2.4em;line-height:1.2;overflow-wrap:anywhere}
+  .card-divider{margin:4px 0}
+  .card-desc{min-height:2.7em;line-height:1.35;margin-bottom:5px;overflow-wrap:anywhere}
+  .card-tags{flex-wrap:nowrap;gap:3px}
+  .card-tags .tag-chip{min-width:0;overflow:hidden;text-overflow:ellipsis;padding:2px 4px;letter-spacing:0}
+  .tag-more{flex:none;color:var(--text-dim)}
+}
+@media(max-width:360px){#header .logo{display:none}}
+@media(max-width:640px) and (max-height:630px) and (orientation:portrait){
+  .card-name,.card-desc{min-height:0;-webkit-line-clamp:1}
+  .card-img-wrap{max-height:max(138px,calc(50svh - 113px))}
 }
 </style>
 </head>
@@ -456,7 +515,7 @@ html:not(.winter) .garland{display:none}
 </div>
 
 <header id="header">
-  <button class="hbtn" onclick="openSidebar()">
+  <button class="hbtn" aria-label="Авторы" onclick="openSidebar()">
     <svg width="18" height="13" fill="none" viewBox="0 0 18 13"><rect width="18" height="1.5" fill="currentColor"/><rect y="5.75" width="12" height="1.5" fill="currentColor"/><rect y="11.5" width="18" height="1.5" fill="currentColor"/></svg>
   </button>
   <div class="logo">русреал</div>
@@ -465,6 +524,12 @@ html:not(.winter) .garland{display:none}
     <input id="search" type="search" placeholder="поиск по имени, автору, тегу..." oninput="onSearch()">
   </div>
 
+  <button id="tools-toggle" type="button" class="hbtn" aria-label="Фильтры и настройки" aria-expanded="false" aria-controls="catalog-tools">
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+      <path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/>
+    </svg>
+  </button>
+  <div id="catalog-tools">
   <div class="filter-group" id="fg-tags">
     <button class="filter-toggle" id="ft-tags" onclick="togglePanel('tags')">
       <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 3h10M3 6h6M5 9h2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
@@ -521,7 +586,9 @@ html:not(.winter) .garland{display:none}
   <button class="hbtn" id="theme-btn" onclick="toggleTheme()">
     <svg id="theme-icon" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 1v2M9 15v2M1 9h2M15 9h2M3.22 3.22l1.41 1.41M13.37 13.37l1.41 1.41M3.22 14.78l1.41-1.41M13.37 4.63l1.41-1.41" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="9" cy="9" r="3" stroke="currentColor" stroke-width="1.4"/></svg>
   </button>
+  </div>
 </header>
+<div id="quick-filters"></div>
 
 <div id="active-pills">
   <span class="pills-label">фильтры:</span>
@@ -580,6 +647,52 @@ let activeAuthor=null,activeTags=new Set(),searchQuery="",sortMode="new";
 let activeUniverse=null,favOnly=false,lightOnly=false,NEW_DAYS=new Set();
 let currentPage=1,perPage=50,filteredBots=[];
 let openPanel=null;
+
+const mobileLayout=matchMedia("(max-width:900px)");
+const header=document.getElementById("header");
+const toolsToggle=document.getElementById("tools-toggle");
+const catalogTools=document.getElementById("catalog-tools");
+const quickFilters=document.getElementById("quick-filters");
+const seasonFilters=document.querySelector(".season-filters");
+const countLabel=document.getElementById("count");
+const searchInput=document.getElementById("search");
+const fullHint=searchInput.placeholder;
+searchInput.setAttribute("aria-label",fullHint);
+function closeTools(){
+  toolsToggle.setAttribute("aria-expanded","false");
+  if(openPanel)closePanel(openPanel);
+}
+function layoutTools(){
+  closeTools();
+  searchInput.placeholder=mobileLayout.matches?"Поиск ботов":fullHint;
+  if(mobileLayout.matches){
+    quickFilters.append(seasonFilters,countLabel);
+  }else{
+    catalogTools.insertBefore(seasonFilters,document.getElementById("fav-toggle"));
+    catalogTools.insertBefore(countLabel,document.getElementById("theme-btn"));
+  }
+}
+layoutTools();
+mobileLayout.addEventListener("change",layoutTools);
+toolsToggle.addEventListener("click",()=>{
+  if(toolsToggle.getAttribute("aria-expanded")==="true")closeTools();
+  else toolsToggle.setAttribute("aria-expanded","true");
+});
+document.addEventListener("pointerdown",e=>{
+  if(mobileLayout.matches&&!toolsToggle.contains(e.target)&&!catalogTools.contains(e.target))closeTools();
+});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"&&toolsToggle.getAttribute("aria-expanded")==="true"){
+    closeTools();
+    toolsToggle.focus();
+  }
+});
+catalogTools.addEventListener("click",e=>{
+  if(mobileLayout.matches&&e.target.closest(".perpage-btn,.hbtn,a"))closeTools();
+});
+window.addEventListener("scroll",()=>{
+  if(mobileLayout.matches&&toolsToggle.getAttribute("aria-expanded")==="true"&&!catalogTools.querySelector("input:focus"))closeTools();
+},{passive:true});
 
 // ── Избранное (localStorage) ──
 const FAV_KEY="rusreal_favs";
@@ -804,6 +917,7 @@ function applyFilters(){
   });
   renderUniverseBar(matches);
   const rest=activeUniverse?matches.filter(b=>b._universe===activeUniverse):matches;
+  toolsToggle.classList.toggle("has-filters",!!(activeTags.size||activeAuthor||favOnly||lightOnly||activeUniverse));
   const hasFilter=activeAuthor||activeTags.size||searchQuery||activeUniverse||favOnly||lightOnly;
   filteredBots=hasFilter?rest:[WELCOME,...rest];
   currentPage=1;renderPage();updateCount();updatePills();

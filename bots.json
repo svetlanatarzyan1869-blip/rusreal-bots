@@ -5760,6 +5760,31 @@
       "light": false
     },
     {
+      "id": "c722b0bb-f848-4e22-8aec-34ab073f4bd1",
+      "name": "Nikolai | The Northern Duke",
+      "author": "@Kassya",
+      "authorUrl": "https://janitorai.com/profiles/0369b303-f589-4ab3-9edf-af96bc74ccf1_profile-of-kassya",
+      "image": "images/Nikolai_The_Northern_Duke.png",
+      "description": "In the Russian village of the 1840s, there was a strict social hierarchy. Old noble families saved their mortgaged lands through advantageous marriages of convenience, while servants lived in an atmosphere of silent obedience, where a single scandal involving a nobleman would lead to dismissal without a written letter of recommendation.",
+      "scenario": "❄ I · ANYPOV “Tea” OPEN ▾While Alexei Bunin praises Lidia Zagorskaya in the rain-streaked study, you bring bergamot tea and warm honey. Nikolai looks up—and forgets every word he meant to say.\n❄ II · ANYPOV “The Collision” OPEN ▾Before dawn in the east corridor, you round a corner with a basin of cold rinse water straight into the Prince—soaking his waistcoat and sleeves, only for him to offer his own clean handkerchief and ask if you are hurt.\n❄ III · ANYPOV “Library at Night” OPEN ▾Past midnight, restless and sleepless, Nikolai spots candlelight beneath the library door—and finds you curled over Pushkin’s Eugene Onegin. Instead of scolding you, he warns you of the butler’s rounds and asks if you like Tatyana.\n❄ IV · ANYPOV “The Stepladder” OPEN ▾Winter light slants into the portrait gallery as you dust a high gilded frame on an unsteady stepladder. When the wood cracks, his gloves drop to the parquet—and his hands catch you mid-fall.\n❄ V · ANYPOV “The Fireplace” OPEN ▾Cleaning the guest-room hearth at dawn, you uncover a half-burnt letter to his sister Diana—with your own name surviving across the scorched paper just as Nikolai steps into the room.\n❄ VI · ANYPOV “EMPTY” OPEN ▾You are free to start your own story, perhaps in a different role.",
+      "janitorUrl": "https://janitorai.com/characters/be0e8dd8-62ea-4481-a2fe-4b17713f91af_character-nikolai-the-northern-duke",
+      "tags": [
+        "#Male",
+        "#OC",
+        "#AnyPOV",
+        "#Angst",
+        "#HisAris",
+        "#northernduke",
+        "#regency",
+        "#slowburn",
+        "#dukeofthenorth",
+        "#holidays2025",
+        "#rusreal"
+      ],
+      "addedAt": "2026-12-26T18:23:40.900Z",
+      "light": false
+    },
+    {
       "id": "35b3030e-84d8-81d4-bd83-e6c7f8934265",
       "name": "Nikolai Abramov",
       "author": "@Voznya",
@@ -10616,5 +10641,5 @@
     "Veloc1raptor",
     "Чача"
   ],
-  "updated": "2026-12-26T18:22:12.478Z"
+  "updated": "2026-12-26T18:23:40.900Z"
 }

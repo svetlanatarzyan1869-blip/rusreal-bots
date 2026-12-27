@@ -133,6 +133,11 @@
       <input type="checkbox" id="f_light" style="width:auto"> ☀️ <b>Не хтонь</b> — светлый сюжет, без мрака/грусти/боли
     </label>
 
+    <label style="display:flex;align-items:center;gap:8px;cursor:pointer;margin-top:10px;font-weight:400">
+      <input type="checkbox" id="f_holiday" style="width:auto">
+      <span>❄️ <b>Новый год</b> — добавить в подборку и украсить карточку гирляндой в зимних темах</span>
+    </label>
+
     <label>Вселенная / серия <span class="hint">— выбери из списка или впиши новую. Пусто = определится автоматически по имени</span></label>
     <input type="text" id="f_universe" list="universeList" placeholder="напр. Bur'ansk Boys">
     <datalist id="universeList"></datalist>
@@ -216,7 +221,20 @@ async function fillUniverseList(){try{const bots=await loadExisting();const dl=$
 const $=id=>document.getElementById(id);
 function stripEmoji(s){return (s||'').replace(/[\p{Extended_Pictographic}‍️\u{1F3FB}-\u{1F3FF}⃣]/gu,'').trim();}
 function parseTags(str){return (str||'').split(/[\s,]+/).map(t=>stripEmoji(t).replace(/^#+/,'').trim()).filter(Boolean).map(t=>'#'+t);}
-function renderTags(){const box=$('tagPreview');box.innerHTML='';parseTags($('f_tags').value).forEach(t=>{const s=document.createElement('span');s.className='tag';s.textContent=t;box.appendChild(s);});}
+const HOLIDAY_TAG='#новый год';
+const holidayPattern=/(^|[\s,])#*новый\s+год(?=$|[\s,])/giu;
+function withoutHoliday(text){return text.replace(holidayPattern,'$1').trim();}
+function setTags(tags){
+  const text=(tags||[]).map(t=>String(t).replace(/^#/,'')).join(' ').trim();
+  $('f_tags').value=withoutHoliday(text);
+  $('f_holiday').checked=!!text.match(holidayPattern);
+}
+function formTags(){
+  const tags=parseTags(withoutHoliday($('f_tags').value));
+  if($('f_holiday').checked)tags.push(HOLIDAY_TAG);
+  return tags;
+}
+function renderTags(){const box=$('tagPreview');box.innerHTML='';formTags().forEach(t=>{const s=document.createElement('span');s.className='tag';s.textContent=t;box.appendChild(s);});}
 function updateTok(){const c=$('f_cardDesc').value;$('tokLine').textContent=`Сейчас: ${c.length} символов ≈ ${estTokens(c)} токенов`;}
 function toast(msg,ok){const s=$('status');s.textContent=msg;s.className='status show '+(ok?'ok':'err');if(ok)setTimeout(()=>s.classList.remove('show'),4000);}
 
@@ -265,7 +283,11 @@ function applyCardFields(parsed,opt={}){
   if((d.first_mes||d.first_message)&&!$('f_firstMes').value.trim())$('f_firstMes').value=d.first_mes||d.first_message;
   const ag=d.alternate_greetings||[];
   if(Array.isArray(ag)&&ag.length&&!$('f_altGreets').value.trim())$('f_altGreets').value=ag.filter(Boolean).join('\n---\n');
-  if(Array.isArray(d.tags)&&d.tags.length&&!$('f_tags').value.trim())$('f_tags').value=d.tags.map(t=>String(t).replace(/^#/,'')).join(' ');
+  if(Array.isArray(d.tags)&&d.tags.length&&!$('f_tags').value.trim() && (opt.fillName!==false || !currentEditBot?.tags?.length)){
+    const marked=$('f_holiday').checked;
+    setTags(d.tags);
+    if(marked || opt.fillName===false)$('f_holiday').checked=marked;
+  }
   if(d.creator&&!$('f_author').value)$('f_author').value='@'+String(d.creator).replace(/^@/,'');
   if(opt.fillName!==false)autoClosed(d.personality,d.first_mes||d.first_message);
   renderTags();updateTok();
@@ -314,7 +336,7 @@ async function fillFromExisting(bot){
   $('f_author').value=bot.author||'';
   $('f_authorUrl').value=bot.authorUrl||'';
   $('f_janitorUrl').value=bot.janitorUrl||'';
-  $('f_tags').value=(bot.tags||[]).map(t=>String(t).replace(/^#/,'')).join(' ');
+  setTags(bot.tags);
   $('f_light').checked=bot.light===true;
   $('f_universe').value=bot.universe||'';
   $('f_closed').checked=bot.noCard===true;
@@ -334,7 +356,18 @@ async function fillFromExisting(bot){
 /* ── очистка по кнопке ──────────────────────────────────────────────── */
 $('btnClean').onclick=()=>{const before=$('f_cardDesc').value;const after=cleanDescription(before);$('f_cardDesc').value=after;updateTok();const tb=estTokens(before),ta=estTokens(after);$('cleanNote').textContent=tb>ta?`убрано ~${tb-ta} токенов (${Math.round((1-ta/tb)*100||0)}%)`:'уже чисто';};
 $('f_cardDesc').addEventListener('input',updateTok);
-$('f_tags').addEventListener('input',renderTags);
+$('f_tags').addEventListener('input',()=>{
+  const text=$('f_tags').value;
+  if(text.match(holidayPattern)){
+    $('f_holiday').checked=true;
+    $('f_tags').value=withoutHoliday(text);
+  }
+  renderTags();
+});
+$('f_holiday').addEventListener('change',()=>{
+  if(!$('f_holiday').checked)$('f_tags').value=withoutHoliday($('f_tags').value);
+  renderTags();
+});
 
 /* ── обработка ИИ через LinkAPI (общий вызов) ───────────────────────── */
 async function callEnrich(){
@@ -347,7 +380,7 @@ async function callEnrich(){
     personality:$('f_personality').value.trim(),
     scenario:$('f_scenario').value.trim(),
     first_mes:$('f_firstMes').value.trim(),
-    tags:parseTags($('f_tags').value),
+    tags:formTags(),
   })});
   const j=await r.json().catch(()=>({}));
   if(!r.ok||j.ok===false)throw new Error(j.error||('HTTP '+r.status));
@@ -416,7 +449,7 @@ function prefill(d){
   $('f_janitorUrl').value=d.janitorUrl||'';
   $('f_imageUrl').value=d.imageUrl||'';
   if(d.imageUrl)$('f_imgPreview').src=d.imageUrl;
-  $('f_tags').value=(d.tags||[]).join(' ');
+  setTags(d.tags);
   $('f_light').checked=!!d.light;
   $('f_universe').value=d.universe||'';
   const rawDesc=d.description||'';
@@ -458,7 +491,7 @@ $('btnSave').onclick=async()=>{
       description:$('f_cardDesc').value.trim(),
       noCard:$('f_closed').checked,
       scenario:$('f_scenario').value.trim(),
-      tags:parseTags($('f_tags').value),
+      tags:formTags(),
       light:$('f_light').checked,
       universe:$('f_universe').value.trim(),
     },
@@ -469,7 +502,7 @@ $('btnSave').onclick=async()=>{
       scenario:$('f_scenario').value.trim(),
       first_mes:$('f_firstMes').value.trim(),
       alternate_greetings:$('f_altGreets').value.split(/\n-{3,}\n/).map(s=>s.trim()).filter(Boolean),
-      tags:parseTags($('f_tags').value).map(t=>t.replace(/^#/,'')),
+      tags:formTags().map(t=>t.replace(/^#/,'')),
       creator:$('f_author').value.trim().replace(/^@/,''),
     },
     imageUrl:$('f_imageUrl').value.trim()||null,
@@ -480,6 +513,8 @@ $('btnSave').onclick=async()=>{
     const r=await fetch(cfg.endpoint,{method:'POST',headers:{'Content-Type':'application/json','x-add-secret':cfg.secret},body:JSON.stringify(payload)});
     const j=await r.json().catch(()=>({}));
     if(!r.ok||j.ok===false)throw new Error(j.error||('HTTP '+r.status));
+    const saved=EXISTING.find(b=>payload.bot.id && b.id===payload.bot.id);
+    if(saved)saved.tags=payload.bot.tags;
     toast('✅ '+(j.message||'Добавлено! Сайт обновится через минуту'),true);
     btn.textContent='✅ Готово';
     setTimeout(()=>{btn.disabled=false;btn.textContent='💾 Сохранить ещё одного';},1500);
@@ -511,7 +546,7 @@ $('btnDelete').onclick=async()=>{
     editingId=null;currentEditBot=null;
     $('mode').textContent='ручной ввод';
     ['f_name','f_author','f_authorUrl','f_janitorUrl','f_imageUrl','f_tags','f_universe','f_cardDesc','f_scenario','f_firstMes','f_altGreets','f_personality'].forEach(id=>$(id).value='');
-    $('f_light').checked=false;$('f_closed').checked=false;$('f_imgPreview').src='';renderTags();updateTok();
+    $('f_holiday').checked=false;$('f_light').checked=false;$('f_closed').checked=false;$('f_imgPreview').src='';renderTags();updateTok();
     navIdx=-1;if(SORTED.length){$('navPos').textContent='— / '+SORTED.length;}else{$('navBar').style.display='none';}
     btn.style.display='none';$('deleteNote').textContent='';
   }catch(e){

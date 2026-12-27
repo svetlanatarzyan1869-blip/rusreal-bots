@@ -775,34 +775,10 @@ async function init(){
     const response=await fetch("bots.json");
     if(!response.ok)throw new Error("HTTP "+response.status);
     const data=await response.json();
-    const holidayIds=new Set([
-      "35b3030e-84d8-8105-8de9-f052e5a794b3",
-      "35b3030e-84d8-81f8-9f2f-da87533bfbb3",
-      "35b3030e-84d8-8145-ab17-ed430a049471",
-      "35b3030e-84d8-813f-b8b0-dabf4749f020",
-      "36f3030e-84d8-804a-8e97-f016478ffc22",
-      "9e48653b-ca20-401d-a220-ee3795c4aaaf",
-      "476b5ca0-a122-4c0c-a72d-8de44d9d7b2a",
-      "3633030e-84d8-80ef-bc7c-fe2a3b879993",
-      "bf840a4f-4bbe-4f0c-9375-dae564d2e0f1",
-      "35b3030e-84d8-810a-a03c-dce0cf7f0a66",
-      "907f2e3e-5bc6-4763-9117-22a22c00f541",
-      "3bcfd69e-729b-4779-b60b-ab4876d6bcab",
-      "52a9031b-bf4a-43d4-9c32-44dbec914dcf",
-      "a2ef277b-5dec-49c6-b044-4510ba78bb62",
-      "f09ce23a-97ab-4ae9-9c05-954ed7c64f7d",
-      "3a43030e-84d8-8048-a5ce-fba81c11ba57",
-      "a07af705-73a6-4c53-bdcf-e48082abe4e2",
-      "df5c1466-e180-4202-9654-41c55d0b133b"
-]);
-    for(const bot of data.bots){
-      bot.tags=bot.tags||[];
-      if(holidayIds.has(bot.id)&&!bot.tags.some(t=>t.toLowerCase()==="#новый год"))bot.tags.push("#новый год");
-    }
     const raw=(data.bots||[])
       .filter(b=>!b.tags||!b.tags.some(t=>t.toLowerCase().includes('инструкц')))
       .filter(b=>(b.janitorUrl||b.image)&&(b.description||b.tags&&b.tags.length))
-      .map(b=>({...b,author:normAuthor(b.author),tags:sortedTags(b.tags.map(t=>t[0]+t.slice(1).toLowerCase()))}));
+      .map(b=>({...b,author:normAuthor(b.author),tags:sortedTags((b.tags||[]).map(t=>t[0]+t.slice(1).toLowerCase()))}));
     UNIVERSES=computeUniverses(raw);
     NEW_DAYS=new Set([...new Set(raw.map(b=>b.addedAt?String(b.addedAt).slice(0,10):"").filter(Boolean))].sort().reverse().slice(0,2));
     sortRest(raw,sortMode);

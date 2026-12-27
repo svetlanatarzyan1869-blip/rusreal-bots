@@ -790,8 +790,7 @@ async function init(){
     document.getElementById("grid").style.display="grid";
     renderAuthorSidebar();renderFilterList("tags",ALL_TAGS);renderFilterList("authors",ALL_AUTHORS);
     updateFavToggle();document.getElementById("sort-select").value=sortMode;
-    if(!location.hash&&document.documentElement.classList.contains("winter"))toggleTagItem(document.getElementById("holiday"));
-    else applyFilters();
+    applyFilters();
     const saved=localStorage.getItem("theme")||"dark";
     document.documentElement.setAttribute("data-theme",saved);
     updateThemeIcon(saved);

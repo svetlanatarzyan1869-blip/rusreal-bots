@@ -718,7 +718,12 @@ function universeOf(name){
   return u;
 }
 // ручные вселенные по ключевому слову (в имени ИЛИ описании) — для тех, что не в конце имени
+function isSur86(b){
+  const marker=/(?:^|[^\p{L}\p{N}])sur86(?![\p{L}\p{N}])/iu;
+  return marker.test(b.name||"") || (b.tags||[]).some(t=>/^#?sur86$/i.test(t));
+}
 const MANUAL_UNIVERSES=[
+  {name:"СУРГУТСКИЕ",test:isSur86},
   {name:"RASKOL 17",test:b=>/раскол|raskol|schism\s*17|\br17\b/i.test(b.name||"")},
   {name:"Агаповка",test:b=>/агаповк/i.test((b.name||"")+" "+(b.description||""))||/калашников/i.test(b.name||"")},
 ];
@@ -726,7 +731,7 @@ const excludedUniverses=new Set(["endless summer","eternal frost","the pace of d
 function computeUniverses(bots){
   // частота авто-хвостов (без учёта регистра) — какие суффиксы считать настоящей серией
   const freq={},display={};
-  bots.forEach(b=>{const u=universeOf(b.name);if(u){const k=u.toLowerCase();freq[k]=(freq[k]||0)+1;if(!display[k])display[k]=u;}});
+  bots.forEach(b=>{if(isSur86(b))return;const u=universeOf(b.name);if(u){const k=u.toLowerCase();freq[k]=(freq[k]||0)+1;if(!display[k])display[k]=u;}});
   const autoReal=new Set(Object.keys(freq).filter(k=>freq[k]>=2));
   // эффективная вселенная бота: явное поле universe > ручной шаблон > авто-серия
   const count={};
